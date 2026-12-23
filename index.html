@@ -1,0 +1,2923 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn tập KHDL&amp;TTNT — Trắc nghiệm cuối kỳ (115 câu)</title>
+  <meta name="description" content="Web ôn tập trắc nghiệm cuối kỳ học phần KHDL&amp;TTNT: đủ 115 câu có đáp án, giải thích chi tiết, thi thử 40 câu chấm điểm thang 10, Flashcard và lưu tiến độ riêng trên từng máy." />
+  <meta name="theme-color" content="#3454d1" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://honann2304-code.github.io/on-tap-khdl-ttnt/" />
+  <meta property="og:title" content="Ôn tập KHDL&amp;TTNT — 115 câu trắc nghiệm cuối kỳ" />
+  <meta property="og:description" content="Luyện theo 5 chương, thi thử 40 câu/30 phút chấm điểm thang 10, tự gom câu sai, Flashcard 3D và tra cứu đáp án có giải thích. Tiến độ mỗi người lưu riêng!" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%233454d1'/%3E%3Cstop offset='1' stop-color='%235b3fd6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='white'%3EAI%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-2: #f0f3f9;
+      --surface-3: #e7ecf5;
+      --border: #dfe5f0;
+      --border-strong: #c8d2e4;
+      --text: #141c2c;
+      --text-2: #4b5870;
+      --text-3: #717f96;
+      --primary: #3454d1;
+      --primary-hover: #2742b0;
+      --primary-soft: #ecf0ff;
+      --primary-ring: rgba(52, 84, 209, 0.22);
+      --ok: #0f7b55;
+      --ok-bg: #e8f7f1;
+      --ok-border: #9bdcc3;
+      --bad: #c92a42;
+      --bad-bg: #fdecef;
+      --bad-border: #f3b2be;
+      --warn: #a65c00;
+      --warn-bg: #fff6e5;
+      --warn-border: #f2cf8b;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.06);
+      --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.10);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --font: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0c111b;
+      --surface: #141b29;
+      --surface-2: #1b2436;
+      --surface-3: #232e44;
+      --border: #253147;
+      --border-strong: #344360;
+      --text: #eef2f8;
+      --text-2: #a9b5ca;
+      --text-3: #7f8da6;
+      --primary: #6382ff;
+      --primary-hover: #7b96ff;
+      --primary-soft: rgba(99, 130, 255, 0.16);
+      --primary-ring: rgba(99, 130, 255, 0.28);
+      --ok: #3bd198;
+      --ok-bg: rgba(59, 209, 152, 0.14);
+      --ok-border: rgba(59, 209, 152, 0.42);
+      --bad: #ff6b81;
+      --bad-bg: rgba(255, 107, 129, 0.14);
+      --bad-border: rgba(255, 107, 129, 0.42);
+      --warn: #f8b74a;
+      --warn-bg: rgba(248, 183, 74, 0.14);
+      --warn-border: rgba(248, 183, 74, 0.42);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select { font-family: inherit; font-size: inherit; color: inherit; }
+    button { cursor: pointer; }
+    a { color: var(--primary); }
+
+    .hidden { display: none !important; }
+    .mono { font-family: var(--mono); }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      border: 0;
+      background: none;
+      padding: 0;
+      text-align: left;
+    }
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #3454d1 0%, #5b3fd6 100%);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.92rem;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(52, 84, 209, 0.28);
+    }
+    .brand-title { font-weight: 700; font-size: 0.98rem; line-height: 1.2; }
+    .brand-sub { font-size: 0.76rem; color: var(--text-3); margin-top: 1px; }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--surface-2);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+    .nav-tab {
+      border: 0;
+      background: transparent;
+      padding: 7px 14px;
+      border-radius: 9px;
+      font-size: 0.87rem;
+      font-weight: 600;
+      color: var(--text-2);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+      white-space: nowrap;
+    }
+    .nav-tab:hover { color: var(--text); }
+    .nav-tab.active {
+      background: var(--surface);
+      color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--ok);
+      display: inline-block;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      display: grid;
+      place-items: center;
+      color: var(--text-2);
+      transition: border-color 0.15s, background 0.15s, color 0.15s;
+    }
+    .icon-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+      background: var(--surface-2);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+    }
+
+    /* Common UI */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 11px;
+      padding: 10px 16px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      transition: transform 0.08s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .btn:hover:not(:disabled) {
+      background: var(--surface-2);
+      border-color: var(--border-strong);
+    }
+    .btn:active:not(:disabled) { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+      box-shadow: 0 3px 10px rgba(52, 84, 209, 0.24);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      border-color: var(--primary-hover);
+    }
+    .btn-soft {
+      background: var(--primary-soft);
+      border-color: transparent;
+      color: var(--primary);
+    }
+    .btn-soft:hover:not(:disabled) {
+      background: color-mix(in srgb, var(--primary-soft) 80%, var(--primary) 12%);
+    }
+    .btn-danger {
+      background: var(--bad-bg);
+      border-color: var(--bad-border);
+      color: var(--bad);
+    }
+    .btn-danger:hover:not(:disabled) {
+      background: color-mix(in srgb, var(--bad-bg) 80%, var(--bad) 15%);
+    }
+    .btn-sm { padding: 7px 12px; font-size: 0.82rem; border-radius: 9px; }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--surface-2);
+      color: var(--text-2);
+      border: 1px solid var(--border);
+    }
+    .pill-primary { background: var(--primary-soft); color: var(--primary); border-color: transparent; }
+    .pill-ok { background: var(--ok-bg); color: var(--ok); border-color: var(--ok-border); }
+    .pill-bad { background: var(--bad-bg); color: var(--bad); border-color: var(--bad-border); }
+    .pill-warn { background: var(--warn-bg); color: var(--warn); border-color: var(--warn-border); }
+
+    /* Home / Dashboard */
+    .hero {
+      padding: 26px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+      background:
+        radial-gradient(circle at 95% 10%, color-mix(in srgb, var(--primary) 12%, transparent), transparent 46%),
+        var(--surface);
+      margin-bottom: 18px;
+    }
+    .hero > div { min-width: 0; }
+    .hero h1 {
+      margin: 8px 0 6px;
+      font-size: 1.65rem;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--text-2);
+      max-width: 62ch;
+      font-size: 0.94rem;
+    }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .stat-chip {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 8px 13px;
+      min-width: 96px;
+    }
+    .stat-chip .val { font-size: 1.2rem; font-weight: 800; line-height: 1.15; font-family: var(--mono); }
+    .stat-chip .lbl { font-size: 0.75rem; color: var(--text-3); margin-top: 2px; }
+
+    .ring-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 10px;
+    }
+    .ring-svg { width: 122px; height: 122px; }
+    .ring-track { fill: none; stroke: var(--surface-3); stroke-width: 10; }
+    .ring-fill {
+      fill: none;
+      stroke: var(--primary);
+      stroke-width: 10;
+      stroke-linecap: round;
+      transform: rotate(-90deg);
+      transform-origin: 50% 50%;
+      transition: stroke-dashoffset 0.5s ease;
+    }
+    .ring-label { font-size: 1.4rem; font-weight: 800; fill: var(--text); font-family: var(--mono); }
+    .ring-sub { font-size: 0.62rem; fill: var(--text-3); font-weight: 700; letter-spacing: 0.04em; }
+
+    .resume-banner {
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      border: 1px solid var(--ok-border);
+      background: var(--ok-bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .resume-banner strong { color: var(--ok); }
+    .resume-banner .desc { font-size: 0.87rem; color: var(--text-2); }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 24px 0 12px;
+      flex-wrap: wrap;
+    }
+    .section-head h2 { margin: 0; font-size: 1.08rem; letter-spacing: -0.01em; }
+    .section-head span { font-size: 0.83rem; color: var(--text-3); }
+
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .mode-card {
+      padding: 18px;
+      text-align: left;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.14s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .mode-card:hover:not(:disabled) {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-md);
+    }
+    .mode-card:disabled { opacity: 0.52; cursor: not-allowed; }
+    .mode-card .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .mode-ico {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 1.15rem;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .mode-ico.ok { background: var(--ok-bg); color: var(--ok); }
+    .mode-ico.bad { background: var(--bad-bg); color: var(--bad); }
+    .mode-ico.warn { background: var(--warn-bg); color: var(--warn); }
+    .mode-card h3 { margin: 0; font-size: 0.98rem; }
+    .mode-card p { margin: 0; font-size: 0.83rem; color: var(--text-2); line-height: 1.45; }
+
+    .chapter-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (min-width: 681px) {
+      .chapter-grid > .chapter-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+      }
+    }
+    .chapter-card {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .chapter-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .chapter-card h3 { margin: 4px 0 2px; font-size: 0.98rem; }
+    .chapter-meta { font-size: 0.8rem; color: var(--text-3); }
+    .prog-bar {
+      width: 100%;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--surface-3);
+      overflow: hidden;
+    }
+    .prog-bar > div {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--primary);
+      transition: width 0.4s ease;
+    }
+    .prog-bar.ok > div { background: var(--ok); }
+    .chapter-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .history-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .history-row {
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .history-score {
+      font-family: var(--mono);
+      font-weight: 800;
+      font-size: 1rem;
+      min-width: 68px;
+    }
+
+    .notice-box {
+      margin-top: 20px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--warn-border);
+      background: var(--warn-bg);
+      font-size: 0.84rem;
+      color: var(--text);
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .notice-box strong { color: var(--warn); }
+
+    /* Quiz Layout */
+    .quiz-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 292px;
+      gap: 18px;
+      align-items: start;
+    }
+    .quiz-topbar {
+      padding: 13px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .quiz-progress-wrap {
+      flex: 1;
+      min-width: 180px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .quiz-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .timer-pill {
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 5px 11px;
+      border-radius: 9px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .timer-pill.warn { background: var(--warn-bg); color: var(--warn); border-color: var(--warn-border); }
+    .timer-pill.danger { background: var(--bad-bg); color: var(--bad); border-color: var(--bad-border); }
+
+    .q-card {
+      padding: 26px;
+    }
+    .q-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .q-badges { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .star-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      border-radius: 9px;
+      padding: 5px 11px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-2);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .star-btn.active {
+      background: var(--warn-bg);
+      border-color: var(--warn-border);
+      color: var(--warn);
+    }
+    .q-text {
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1.5;
+      margin: 0 0 20px;
+      letter-spacing: -0.01em;
+    }
+
+    .opts-list { display: flex; flex-direction: column; gap: 10px; }
+    .opt-btn {
+      width: 100%;
+      text-align: left;
+      padding: 13px 15px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      transition: border-color 0.14s, background 0.14s, box-shadow 0.14s;
+      line-height: 1.48;
+      font-size: 0.96rem;
+    }
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      box-shadow: 0 0 0 3px var(--primary-ring);
+    }
+    .opt-btn.correct {
+      border-color: var(--ok);
+      background: var(--ok-bg);
+    }
+    .opt-btn.wrong {
+      border-color: var(--bad);
+      background: var(--bad-bg);
+    }
+    .opt-key {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 0.84rem;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .opt-btn.selected .opt-key { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .opt-btn.correct .opt-key { background: var(--ok); color: #fff; border-color: var(--ok); }
+    .opt-btn.wrong .opt-key { background: var(--bad); color: #fff; border-color: var(--bad); }
+    .opt-text { flex: 1; padding-top: 2px; }
+    .opt-mark { font-size: 0.95rem; font-weight: 800; padding-top: 2px; flex-shrink: 0; }
+    .opt-btn.correct .opt-mark { color: var(--ok); }
+    .opt-btn.wrong .opt-mark { color: var(--bad); }
+
+    .exp-box {
+      margin-top: 18px;
+      padding: 15px 17px;
+      border-radius: 12px;
+      border: 1px solid var(--ok-border);
+      background: var(--ok-bg);
+      font-size: 0.91rem;
+      animation: fadeUp 0.18s ease;
+    }
+    .exp-box.is-wrong {
+      border-color: var(--bad-border);
+      background: var(--bad-bg);
+    }
+    .exp-box .exp-title {
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--ok);
+    }
+    .exp-box.is-wrong .exp-title { color: var(--bad); }
+    .exp-note {
+      margin-top: 10px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      font-size: 0.84rem;
+      color: var(--text);
+    }
+    .exp-note strong { color: var(--warn); }
+
+    .quiz-nav {
+      margin-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .kbd-hint {
+      font-size: 0.78rem;
+      color: var(--text-3);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    kbd {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      color: var(--text-2);
+    }
+
+    /* Palette Sidebar */
+    .palette-card {
+      padding: 16px;
+      position: sticky;
+      top: 82px;
+    }
+    .palette-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .palette-head h3 { margin: 0; font-size: 0.92rem; }
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      max-height: 52vh;
+      overflow-y: auto;
+      padding: 2px;
+    }
+    .pal-btn {
+      position: relative;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-2);
+      transition: border-color 0.12s, background 0.12s;
+    }
+    .pal-btn:hover { border-color: var(--primary); }
+    .pal-btn.answered { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+    .pal-btn.ok { background: color-mix(in srgb, var(--ok) 18%, var(--surface)); border-color: var(--ok-border); color: var(--ok); }
+    .pal-btn.bad { background: color-mix(in srgb, var(--bad) 16%, var(--surface)); border-color: var(--bad-border); color: var(--bad); }
+    .pal-btn.current { box-shadow: 0 0 0 2.5px var(--primary); font-weight: 800; }
+    .pal-btn.flagged::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      right: 3px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #e59300;
+    }
+    .palette-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.74rem;
+      color: var(--text-3);
+    }
+    .leg-item { display: inline-flex; align-items: center; gap: 5px; }
+    .leg-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; border: 1px solid var(--border); background: var(--surface-2); }
+    .leg-dot.ok { background: var(--ok-bg); border-color: var(--ok-border); }
+    .leg-dot.bad { background: var(--bad-bg); border-color: var(--bad-border); }
+    .leg-dot.ans { background: var(--primary-soft); border-color: var(--primary); }
+    .leg-dot.star { background: #e59300; border-color: #e59300; border-radius: 50%; }
+
+    .mobile-pal-btn { display: none; }
+
+    /* Result View */
+    .result-hero {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 28px;
+      align-items: center;
+      margin-bottom: 18px;
+    }
+    .score-big {
+      width: 146px;
+      height: 146px;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 8px solid var(--primary);
+      background: var(--primary-soft);
+      text-align: center;
+    }
+    .score-big.ok { border-color: var(--ok); background: var(--ok-bg); }
+    .score-big.warn { border-color: var(--warn); background: var(--warn-bg); }
+    .score-big.bad { border-color: var(--bad); background: var(--bad-bg); }
+    .score-big .num { font-family: var(--mono); font-size: 2.2rem; font-weight: 800; line-height: 1; }
+    .score-big .denom { font-size: 0.78rem; color: var(--text-2); margin-top: 4px; font-weight: 600; }
+
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .bd-card { padding: 14px 16px; }
+    .bd-card .title { font-size: 0.84rem; font-weight: 700; margin-bottom: 6px; }
+    .bd-card .nums { font-size: 0.78rem; color: var(--text-3); margin-top: 6px; display: flex; justify-content: space-between; }
+
+    .filter-pills { display: flex; gap: 7px; flex-wrap: wrap; }
+    .filter-pill {
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--text-2);
+    }
+    .filter-pill.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .review-list { display: flex; flex-direction: column; gap: 12px; margin-top: 14px; }
+    .review-card { padding: 18px 20px; }
+    .review-card h4 { margin: 8px 0 12px; font-size: 0.98rem; line-height: 1.48; }
+    .review-opts { display: flex; flex-direction: column; gap: 6px; margin-bottom: 10px; }
+    .review-opt {
+      padding: 8px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      display: flex;
+      gap: 8px;
+      align-items: baseline;
+    }
+    .review-opt.is-correct { background: var(--ok-bg); border-color: var(--ok-border); font-weight: 600; }
+    .review-opt.is-user-wrong { background: var(--bad-bg); border-color: var(--bad-border); text-decoration: line-through; }
+
+    /* Flashcards */
+    .flash-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .flash-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .flash-scene {
+      perspective: 1200px;
+      margin: 14px 0 18px;
+    }
+    .flash-card {
+      position: relative;
+      width: 100%;
+      min-height: 330px;
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+    .flash-card.flipped { transform: rotateY(180deg); }
+    .flash-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow-y: auto;
+    }
+    .flash-back {
+      transform: rotateY(180deg);
+      border-color: var(--ok-border);
+      background: radial-gradient(circle at 100% 0%, var(--ok-bg), var(--surface) 58%);
+    }
+    .flash-q {
+      font-size: 1.24rem;
+      font-weight: 700;
+      line-height: 1.48;
+      margin: 14px 0;
+    }
+    .flash-mini-opts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 7px;
+      margin-top: 8px;
+    }
+    .flash-mini-opt {
+      font-size: 0.82rem;
+      padding: 7px 10px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text-2);
+    }
+    .flash-ans-big {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      margin: 12px 0;
+    }
+    .flash-ans-letter {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--ok);
+      color: #fff;
+      font-family: var(--mono);
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .flash-ans-text { font-size: 1.04rem; font-weight: 700; padding-top: 4px; }
+    .flash-exp { font-size: 0.92rem; color: var(--text-2); line-height: 1.55; }
+    .flash-foot-hint { font-size: 0.78rem; color: var(--text-3); text-align: center; margin-top: 10px; }
+    .flash-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    /* Answer Bank */
+    .bank-toolbar {
+      padding: 14px 16px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+    .search-input {
+      flex: 1;
+      min-width: 260px;
+      padding: 9px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-ring); background: var(--surface); }
+    .select-input {
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      outline: none;
+    }
+    .quick-key-wrap {
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .quick-key-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(66px, 1fr));
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .qk-cell {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      border-radius: 8px;
+      padding: 5px 6px;
+      font-family: var(--mono);
+      font-size: 0.76rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 3px;
+    }
+    .qk-cell:hover { border-color: var(--primary); background: var(--primary-soft); }
+    .qk-cell.tricky { border-color: var(--warn-border); background: var(--warn-bg); }
+    .qk-cell .ans { font-weight: 800; color: var(--primary); }
+    .qk-cell.tricky .ans { color: var(--warn); }
+
+    .bank-list { display: flex; flex-direction: column; gap: 11px; }
+    .bank-card { padding: 17px 19px; }
+    .bank-card h4 { margin: 8px 0 11px; font-size: 0.98rem; line-height: 1.48; }
+    .bank-opts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+    .bank-opt {
+      padding: 8px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-size: 0.87rem;
+      line-height: 1.42;
+    }
+    .bank-opt.ans-shown {
+      background: var(--ok-bg);
+      border-color: var(--ok-border);
+      font-weight: 600;
+    }
+    .bank-exp {
+      font-size: 0.86rem;
+      color: var(--text-2);
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(12, 17, 27, 0.56);
+      backdrop-filter: blur(4px);
+      display: grid;
+      place-items: center;
+      padding: 16px;
+    }
+    .modal {
+      width: 100%;
+      max-width: 540px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: var(--shadow-lg);
+      padding: 22px;
+      max-height: 90vh;
+      overflow-y: auto;
+      animation: fadeUp 0.16s ease;
+    }
+    .modal h3 { margin: 0 0 6px; font-size: 1.15rem; }
+    .modal p.sub { margin: 0 0 16px; color: var(--text-2); font-size: 0.88rem; }
+    .form-group { margin-bottom: 14px; }
+    .form-label { display: block; font-weight: 600; font-size: 0.85rem; margin-bottom: 7px; }
+    .check-grid { display: grid; grid-template-columns: 1fr; gap: 6px; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+    .seg-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .seg-btn {
+      padding: 7px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-2);
+    }
+    .seg-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--text);
+      color: var(--surface);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 120;
+      max-width: 92vw;
+      text-align: center;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 940px) {
+      .quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .quiz-layout { grid-template-columns: 1fr; }
+      .palette-card {
+        display: none;
+        position: fixed;
+        inset: auto 12px 12px 12px;
+        top: auto;
+        z-index: 70;
+        box-shadow: var(--shadow-lg);
+        max-height: 68vh;
+      }
+      .palette-card.mobile-open { display: block; }
+      .mobile-pal-btn { display: inline-flex; }
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner { padding: 10px 12px; gap: 10px; }
+      .brand-title { font-size: 0.92rem; }
+      .brand-sub { font-size: 0.72rem; }
+      .brand-icon { width: 34px; height: 34px; font-size: 0.84rem; }
+      .nav-tabs { order: 3; width: 100%; padding: 3px; gap: 2px; }
+      .nav-tab { padding: 7px 4px; font-size: 0.78rem; flex: 1; justify-content: center; min-width: 0; gap: 4px; }
+      .container { padding: 14px 12px 56px; width: 100%; }
+      .hero { grid-template-columns: minmax(0, 1fr); padding: 18px; gap: 14px; }
+      .hero h1 { font-size: 1.3rem; }
+      .hero p { font-size: 0.88rem; }
+      .hero-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .stat-chip { min-width: 0; }
+      .ring-wrap { flex-direction: row; justify-content: flex-start; padding: 0; }
+      .ring-svg { width: 88px; height: 88px; }
+      .quick-grid, .chapter-grid, .bank-opts, .flash-mini-opts { grid-template-columns: minmax(0, 1fr); }
+      .mode-card, .chapter-card, .q-card, .card { min-width: 0; max-width: 100%; }
+      .result-hero { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
+      .q-card { padding: 16px; }
+      .q-text { font-size: 1.03rem; }
+      .flash-face { padding: 18px; }
+      .flash-card { min-height: 410px; }
+      .kbd-hint { display: none; }
+    }
+
+    /* Print */
+    @media print {
+      .topbar, .bank-toolbar, .toast, .modal-backdrop, .btn, .star-btn { display: none !important; }
+      body { background: #fff; color: #000; }
+      .container { max-width: 100%; padding: 0; }
+      .card, .bank-card, .quick-key-wrap { box-shadow: none; border-color: #bbb; break-inside: avoid; }
+      .bank-opts { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button class="brand" id="btnBrand" title="Về trang tổng quan">
+        <div class="brand-icon">AI</div>
+        <div>
+          <div class="brand-title">Ôn tập KHDL&amp;TTNT</div>
+          <div class="brand-sub">Đề cương cuối kỳ · 115 câu hỏi</div>
+        </div>
+      </button>
+
+      <nav class="nav-tabs" aria-label="Điều hướng chính">
+        <button class="nav-tab active" data-view="home">Tổng quan</button>
+        <button class="nav-tab" data-view="quiz">Luyện tập <span class="nav-dot hidden" id="activeDot"></span></button>
+        <button class="nav-tab" data-view="flash">Flashcard</button>
+        <button class="nav-tab" data-view="bank">Đáp án</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btnShare" title="Chia sẻ trang ôn tập" aria-label="Chia sẻ trang ôn tập">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+        </button>
+        <button class="icon-btn" id="btnTheme" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện Sáng / Tối">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="icon-btn" id="btnResetAll" title="Xóa tiến độ ôn tập" aria-label="Xóa tiến độ ôn tập">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HOME VIEW -->
+    <section id="view-home">
+      <div class="resume-banner hidden" id="resumeBanner">
+        <div>
+          <strong>Đang có bài làm dở dang</strong>
+          <div class="desc" id="resumeDesc"></div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn btn-sm" id="btnDiscardSession">Hủy bài</button>
+          <button class="btn btn-primary btn-sm" id="btnResumeSession">Tiếp tục làm →</button>
+        </div>
+      </div>
+
+      <div class="card hero">
+        <div>
+          <span class="pill pill-primary">KHDL &amp; TTNT · Đề cương cuối kỳ</span>
+          <h1>Ôn chắc toàn bộ 115 câu hỏi trắc nghiệm</h1>
+          <p>Học nhanh theo từng chương, thi thử bấm giờ chấm điểm thang 10, tự động gom câu sai, lật flashcard và tra cứu đáp án có giải thích chi tiết. Tiến độ được lưu tự động trên trình duyệt.</p>
+          <div class="hero-stats">
+            <div class="stat-chip"><div class="val" id="statAttempted">0</div><div class="lbl">Đã làm / 115</div></div>
+            <div class="stat-chip"><div class="val" id="statAccuracy" style="color:var(--ok)">0%</div><div class="lbl">Độ chính xác</div></div>
+            <div class="stat-chip"><div class="val" id="statWrong" style="color:var(--bad)">0</div><div class="lbl">Cần ôn lại</div></div>
+            <div class="stat-chip"><div class="val" id="statStarred" style="color:var(--warn)">0</div><div class="lbl">Đánh dấu sao</div></div>
+          </div>
+        </div>
+        <div class="ring-wrap">
+          <svg class="ring-svg" viewBox="0 0 120 120">
+            <circle class="ring-track" cx="60" cy="60" r="50" />
+            <circle class="ring-fill" id="masteryRing" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="314.16" />
+            <text class="ring-label" id="masteryPct" x="60" y="54" text-anchor="middle" dominant-baseline="middle">0%</text>
+            <text class="ring-sub" x="60" y="76" text-anchor="middle">ĐÃ THUỘC</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <h2>Chọn chế độ ôn tập</h2>
+        <span>Bấm vào một thẻ để bắt đầu ngay</span>
+      </div>
+      <div class="quick-grid">
+        <button class="mode-card" id="actFullPractice">
+          <div class="top">
+            <div class="mode-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            <span class="pill pill-primary">115 câu</span>
+          </div>
+          <h3>Luyện toàn bộ đề cương</h3>
+          <p>Hiện đáp án và giải thích ngay sau mỗi câu. Đi lần lượt từ Câu 1 đến Câu 116.</p>
+        </button>
+
+        <button class="mode-card" id="actMockExam">
+          <div class="top">
+            <div class="mode-ico ok"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/><path d="M12 2v3"/></svg></div>
+            <span class="pill pill-ok">40 câu · 30p</span>
+          </div>
+          <h3>Thi thử giống thi thật</h3>
+          <p>Trộn ngẫu nhiên 40 câu, đếm ngược 30 phút, nộp bài mới chấm điểm thang 10.</p>
+        </button>
+
+        <button class="mode-card" id="actCustomQuiz">
+          <div class="top">
+            <div class="mode-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></div>
+            <span class="pill">Tùy chọn</span>
+          </div>
+          <h3>Tạo bài thi tùy chỉnh</h3>
+          <p>Chọn chương muốn ôn, số câu, thời gian, bật/tắt trộn câu hỏi và đảo đáp án.</p>
+        </button>
+
+        <button class="mode-card" id="actWrongOnly">
+          <div class="top">
+            <div class="mode-ico bad"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></div>
+            <span class="pill pill-bad" id="pillWrongCount">0 câu</span>
+          </div>
+          <h3>Ôn lại các câu làm sai</h3>
+          <p>Tập trung xử lý các câu bạn từng chọn sai cho đến khi làm đúng toàn bộ.</p>
+        </button>
+
+        <button class="mode-card" id="actStarredOnly">
+          <div class="top">
+            <div class="mode-ico warn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+            <span class="pill pill-warn" id="pillStarCount">0 câu</span>
+          </div>
+          <h3>Câu đã đánh dấu sao</h3>
+          <p>Ôn nhanh những câu bạn chủ động lưu lại để xem trước giờ vào phòng thi.</p>
+        </button>
+
+        <button class="mode-card" id="actTrickyOnly">
+          <div class="top">
+            <div class="mode-ico warn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+            <span class="pill pill-warn" id="pillTrickyCount">6 câu</span>
+          </div>
+          <h3>Câu dễ nhầm / cần lưu ý</h3>
+          <p>Các câu hay gây tranh cãi hoặc bám sát từ khóa giáo trình gốc (11, 16, 28, 42, 77, 94).</p>
+        </button>
+      </div>
+
+      <div class="section-head">
+        <h2>Ôn theo từng chương</h2>
+        <span>5 nhóm kiến thức trong đề cương</span>
+      </div>
+      <div class="chapter-grid" id="chapterGrid"></div>
+
+      <div class="section-head" id="historyHead">
+        <h2>Lịch sử làm bài gần đây</h2>
+        <button class="btn btn-sm" id="btnClearHistory">Xóa lịch sử</button>
+      </div>
+      <div class="history-list" id="historyList"></div>
+
+      <div class="notice-box">
+        <div>📌</div>
+        <div>
+          <strong>Ghi chú bộ đề gốc:</strong> Đề cương được đánh số từ Câu 1 đến Câu 116 nhưng <strong>không có Câu 74</strong> (tổng cộng <strong>115 câu</strong>). Ở Câu 69 đã ẩn dòng đáp án bị lộ trong đề; Câu 50 hỗ trợ dạng Đúng/Sai; các câu dễ nhầm đều kèm hộp giải thích riêng. Khi bật đảo đáp án, các câu có lựa chọn kiểu <em>“Tất cả các đáp án trên”</em> hoặc <em>“Cả A và B”</em> sẽ tự động giữ nguyên vị trí để không bị sai logic.
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="view-quiz" class="hidden">
+      <div class="card quiz-topbar">
+        <div class="quiz-progress-wrap">
+          <span class="pill pill-primary" id="quizModeBadge">Luyện tập</span>
+          <span class="mono" style="font-weight:700;font-size:0.88rem;white-space:nowrap;" id="quizCounter">1 / 115</span>
+          <div class="prog-bar" style="max-width:220px;"><div id="quizProgFill" style="width:0%"></div></div>
+        </div>
+        <div class="quiz-meta-right">
+          <span class="timer-pill" id="quizTimer">00:00</span>
+          <button class="btn btn-sm mobile-pal-btn" id="btnMobilePal">Bảng câu</button>
+          <button class="btn btn-primary btn-sm" id="btnSubmitQuiz">Nộp bài</button>
+        </div>
+      </div>
+
+      <div class="quiz-layout">
+        <div>
+          <article class="card q-card" id="questionCard">
+            <div class="q-header">
+              <div class="q-badges">
+                <span class="pill mono" id="qOrigNum">Câu 1</span>
+                <span class="pill" id="qChapterBadge">Chương 1</span>
+                <span class="pill pill-warn hidden" id="qTrickyBadge">⚠ Dễ nhầm</span>
+              </div>
+              <button class="star-btn" id="btnStarQ" title="Đánh dấu câu này (phím S)">
+                <span id="starGlyph">☆</span> Đánh dấu
+              </button>
+            </div>
+
+            <h2 class="q-text" id="qText"></h2>
+            <div class="opts-list" id="optsList"></div>
+
+            <div class="exp-box hidden" id="expBox">
+              <div class="exp-title" id="expTitle"></div>
+              <div id="expBody"></div>
+              <div class="exp-note hidden" id="expNote"></div>
+            </div>
+
+            <div style="margin-top:14px;" class="hidden" id="revealWrap">
+              <button class="btn btn-sm btn-soft" id="btnRevealAns">Xem đáp án &amp; giải thích</button>
+            </div>
+          </article>
+
+          <div class="quiz-nav">
+            <button class="btn" id="btnPrevQ">← Câu trước</button>
+            <div class="kbd-hint">
+              <span><kbd>A</kbd>–<kbd>D</kbd> chọn</span>
+              <span><kbd>Enter</kbd> / <kbd>→</kbd> tiếp</span>
+              <span><kbd>S</kbd> đánh dấu</span>
+            </div>
+            <button class="btn btn-primary" id="btnNextQ">Câu tiếp →</button>
+          </div>
+        </div>
+
+        <aside class="card palette-card" id="paletteCard">
+          <div class="palette-head">
+            <h3>Bảng câu hỏi</h3>
+            <span class="mono" style="font-size:0.78rem;color:var(--text-3);" id="palDoneText">0/0</span>
+          </div>
+          <div class="palette-grid" id="paletteGrid"></div>
+          <div class="palette-legend">
+            <span class="leg-item"><span class="leg-dot ans"></span>Đã chọn</span>
+            <span class="leg-item"><span class="leg-dot ok"></span>Đúng</span>
+            <span class="leg-item"><span class="leg-dot bad"></span>Sai</span>
+            <span class="leg-item"><span class="leg-dot star"></span>Đánh dấu</span>
+          </div>
+          <div style="margin-top:12px;display:none;" id="palCloseWrap">
+            <button class="btn btn-sm" style="width:100%;" id="btnClosePal">Đóng bảng</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- RESULT VIEW -->
+    <section id="view-result" class="hidden">
+      <div class="card result-hero">
+        <div class="score-big" id="resScoreCircle">
+          <div class="num" id="resScore10">0.0</div>
+          <div class="denom">ĐIỂM / 10</div>
+        </div>
+        <div>
+          <span class="pill pill-primary" id="resModePill">Kết quả</span>
+          <h1 style="margin:8px 0 4px;font-size:1.55rem;" id="resHeadline">Hoàn thành bài làm!</h1>
+          <p style="margin:0;color:var(--text-2);font-size:0.94rem;" id="resSummaryText"></p>
+          <div class="hero-stats">
+            <div class="stat-chip"><div class="val" id="resCorrect" style="color:var(--ok)">0</div><div class="lbl">Câu đúng</div></div>
+            <div class="stat-chip"><div class="val" id="resWrong" style="color:var(--bad)">0</div><div class="lbl">Câu sai</div></div>
+            <div class="stat-chip"><div class="val" id="resSkipped" style="color:var(--text-3)">0</div><div class="lbl">Bỏ trống</div></div>
+            <div class="stat-chip"><div class="val" id="resTime">00:00</div><div class="lbl">Thời gian</div></div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;">
+            <button class="btn btn-primary" id="btnRetryWrong">Làm lại câu sai</button>
+            <button class="btn" id="btnRetrySame">Làm lại đề này</button>
+            <button class="btn btn-soft" id="btnCopyScore">Sao chép kết quả</button>
+            <button class="btn" id="btnResultHome">Về tổng quan</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-head">
+        <h2>Phân tích theo chương</h2>
+        <span>Giúp bạn biết ngay phần nào cần ưu tiên ôn lại</span>
+      </div>
+      <div class="breakdown-grid" id="resBreakdown"></div>
+
+      <div class="section-head">
+        <h2>Chi tiết từng câu</h2>
+        <div class="filter-pills" id="resFilterPills">
+          <button class="filter-pill active" data-rf="all">Tất cả</button>
+          <button class="filter-pill" data-rf="wrong">Chỉ câu sai</button>
+          <button class="filter-pill" data-rf="skipped">Bỏ trống</button>
+          <button class="filter-pill" data-rf="correct">Câu đúng</button>
+        </div>
+      </div>
+      <div class="review-list" id="resReviewList"></div>
+    </section>
+
+    <!-- FLASHCARD VIEW -->
+    <section id="view-flash" class="hidden">
+      <div class="flash-wrap">
+        <div class="card" style="padding:14px 16px;margin-bottom:14px;">
+          <div class="flash-controls" style="margin-bottom:10px;">
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <select class="select-input" id="flashChapter">
+                <option value="all">Tất cả (115 câu)</option>
+                <option value="1">Chương 1: Tổng quan AI (20)</option>
+                <option value="2">Chương 2: KHDL &amp; CSDL (20)</option>
+                <option value="3">Chương 3: Phân tích &amp; ML (20)</option>
+                <option value="4">Chương 4: Prompt Engineering (25)</option>
+                <option value="5">Chương 5: Dự án AI (30)</option>
+                <option value="wrong">Câu từng làm sai</option>
+                <option value="starred">Câu đánh dấu sao</option>
+                <option value="tricky">Câu dễ nhầm</option>
+              </select>
+              <button class="btn btn-sm" id="btnFlashShuffle">Trộn thẻ</button>
+              <button class="btn btn-sm" id="btnFlashOptsToggle">Ẩn 4 lựa chọn</button>
+            </div>
+            <span class="mono" style="font-size:0.86rem;font-weight:700;" id="flashCounter">1 / 115</span>
+          </div>
+          <div class="prog-bar ok"><div id="flashProg" style="width:0%"></div></div>
+        </div>
+
+        <div id="flashEmpty" class="card hidden" style="padding:36px;text-align:center;color:var(--text-2);">
+          Không có thẻ nào trong nhóm lọc này. Hãy chọn nhóm khác!
+        </div>
+
+        <div id="flashActiveArea">
+          <div class="flash-scene">
+            <div class="flash-card" id="flashCard" tabindex="0" role="button" aria-label="Bấm để lật thẻ">
+              <div class="flash-face flash-front">
+                <div>
+                  <div class="q-header" style="margin-bottom:6px;">
+                    <div class="q-badges">
+                      <span class="pill mono" id="flNum">Câu 1</span>
+                      <span class="pill" id="flChap">Chương 1</span>
+                      <span class="pill pill-ok hidden" id="flMastered">✓ Đã thuộc</span>
+                    </div>
+                    <button class="star-btn" id="flStarBtn"><span id="flStarGlyph">☆</span></button>
+                  </div>
+                  <div class="flash-q" id="flQuestion"></div>
+                  <div class="flash-mini-opts" id="flMiniOpts"></div>
+                </div>
+                <div class="flash-foot-hint">Bấm vào thẻ hoặc nhấn phím <kbd>Space</kbd> để xem đáp án</div>
+              </div>
+
+              <div class="flash-face flash-back">
+                <div>
+                  <div class="q-header" style="margin-bottom:6px;">
+                    <div class="q-badges">
+                      <span class="pill pill-ok">Đáp án chuẩn</span>
+                      <span class="pill mono" id="flBackNum">Câu 1</span>
+                    </div>
+                    <span class="pill" style="font-size:0.74rem;">Mặt sau</span>
+                  </div>
+                  <div class="flash-ans-big">
+                    <div class="flash-ans-letter" id="flAnsLetter">A</div>
+                    <div class="flash-ans-text" id="flAnsText"></div>
+                  </div>
+                  <div class="flash-exp" id="flExp"></div>
+                  <div class="exp-note hidden" id="flNote"></div>
+                </div>
+                <div class="flash-foot-hint">Nhấn <kbd>Space</kbd> để lật lại · <kbd>←</kbd> <kbd>→</kbd> chuyển thẻ</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flash-actions">
+            <button class="btn" id="btnFlashPrev">← Trước</button>
+            <button class="btn btn-danger" id="btnFlashNeedReview">Chưa nhớ</button>
+            <button class="btn btn-primary" id="btnFlashKnow">Đã thuộc ✓</button>
+            <button class="btn" id="btnFlashNext">Tiếp →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANSWER BANK VIEW -->
+    <section id="view-bank" class="hidden">
+      <div class="card bank-toolbar">
+        <input class="search-input" id="bankSearch" type="search" placeholder="Tìm số câu hoặc từ khóa (Turing, Pandas...)" />
+        <select class="select-input" id="bankChapter">
+          <option value="all">Tất cả chương</option>
+          <option value="1">Chương 1: Tổng quan AI</option>
+          <option value="2">Chương 2: KHDL &amp; CSDL</option>
+          <option value="3">Chương 3: Phân tích &amp; ML</option>
+          <option value="4">Chương 4: Prompt Engineering</option>
+          <option value="5">Chương 5: Dự án AI</option>
+        </select>
+        <select class="select-input" id="bankFilter">
+          <option value="all">Mọi trạng thái</option>
+          <option value="tricky">Chỉ câu dễ nhầm</option>
+          <option value="wrong">Câu từng làm sai</option>
+          <option value="starred">Câu đánh dấu sao</option>
+        </select>
+        <button class="btn btn-sm" id="btnBankHideAns">Ẩn đáp án</button>
+        <button class="btn btn-sm" id="btnBankPrint">In / PDF</button>
+      </div>
+
+      <div class="card quick-key-wrap" id="quickKeyCard">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+          <div>
+            <strong style="font-size:0.94rem;">Bảng dò đáp án nhanh</strong>
+            <span style="font-size:0.8rem;color:var(--text-3);margin-left:8px;">Bấm vào ô để nhảy tới câu chi tiết · Màu vàng = câu dễ nhầm</span>
+          </div>
+          <span class="pill" id="bankResultCount">115 câu</span>
+        </div>
+        <div class="quick-key-grid" id="quickKeyGrid"></div>
+      </div>
+
+      <div class="bank-list" id="bankList"></div>
+    </section>
+  </main>
+
+  <!-- Custom Quiz Modal -->
+  <div class="modal-backdrop hidden" id="customModal">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="customModalTitle">
+      <h3 id="customModalTitle">Tạo bài ôn / thi thử tùy chỉnh</h3>
+      <p class="sub">Chọn phạm vi kiến thức và chế độ phù hợp với mục tiêu ôn của bạn.</p>
+
+      <div class="form-group">
+        <label class="form-label">Chọn chương muốn ôn</label>
+        <div class="check-grid" id="customChapterChecks"></div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Chế độ làm bài</label>
+        <div class="seg-group" id="customModeSeg">
+          <button type="button" class="seg-btn active" data-val="practice">Luyện tập (hiện đáp án ngay)</button>
+          <button type="button" class="seg-btn" data-val="exam">Thi thử (chấm cuối bài)</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Số lượng câu hỏi</label>
+        <div class="seg-group" id="customCountSeg">
+          <button type="button" class="seg-btn" data-val="10">10</button>
+          <button type="button" class="seg-btn" data-val="20">20</button>
+          <button type="button" class="seg-btn active" data-val="40">40</button>
+          <button type="button" class="seg-btn" data-val="60">60</button>
+          <button type="button" class="seg-btn" data-val="all">Tất cả</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Giới hạn thời gian</label>
+        <div class="seg-group" id="customTimeSeg">
+          <button type="button" class="seg-btn active" data-val="0">Không giới hạn</button>
+          <button type="button" class="seg-btn" data-val="15">15 phút</button>
+          <button type="button" class="seg-btn" data-val="30">30 phút</button>
+          <button type="button" class="seg-btn" data-val="45">45 phút</button>
+          <button type="button" class="seg-btn" data-val="60">60 phút</button>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Tùy chọn nâng cao</label>
+        <div class="check-grid">
+          <label class="check-item"><input type="checkbox" id="optShuffleQ" checked /> Trộn ngẫu nhiên thứ tự câu hỏi</label>
+          <label class="check-item"><input type="checkbox" id="optShuffleO" /> Đảo thứ tự đáp án A/B/C/D (giữ nguyên “Tất cả”, “Cả A và B”)</label>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn" id="btnCancelCustom">Hủy</button>
+        <button class="btn btn-primary" id="btnStartCustom">Bắt đầu ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Share Modal -->
+  <div class="modal-backdrop hidden" id="shareModal">
+    <div class="modal" style="max-width:500px;" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+      <h3 id="shareModalTitle">Chia sẻ cho bạn bè cùng ôn</h3>
+      <p class="sub">Mỗi người mở trang sẽ có tiến độ, lịch sử, câu sai và đánh dấu sao lưu <strong>riêng trên thiết bị của họ</strong> — không bị đụng dữ liệu nhau.</p>
+
+      <div id="shareOnlineBox">
+        <div class="form-group">
+          <label class="form-label" for="shareUrlInput">Đường link chia sẻ</label>
+          <div style="display:flex;gap:8px;">
+            <input class="search-input mono" id="shareUrlInput" type="text" readonly style="font-size:0.82rem;min-width:0;" />
+            <button class="btn btn-primary btn-sm" id="btnCopyShareUrl" style="white-space:nowrap;">Sao chép</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Link vào thẳng nhanh</label>
+          <div class="seg-group" id="shareQuickLinks">
+            <button type="button" class="seg-btn active" data-hash="">Trang chủ</button>
+            <button type="button" class="seg-btn" data-hash="#exam">Thi thử 40 câu</button>
+            <button type="button" class="seg-btn" data-hash="#flash">Flashcard</button>
+            <button type="button" class="seg-btn" data-hash="#bank">Bảng đáp án</button>
+            <button type="button" class="seg-btn" data-hash="#tricky">6 câu dễ nhầm</button>
+          </div>
+        </div>
+        <div class="form-group hidden" id="nativeShareWrap">
+          <button class="btn btn-soft" id="btnNativeShare" style="width:100%;">Mở menu chia sẻ (Zalo, Messenger, Telegram...)</button>
+        </div>
+      </div>
+
+      <div id="shareLocalBox" class="hidden">
+        <div class="notice-box" style="margin-top:0;">
+          <div>ℹ️</div>
+          <div>
+            <strong>Đang mở từ file trên máy (offline):</strong> File này chưa có link public trên mạng. Bạn có thể:
+            <ul style="margin:6px 0 0;padding-left:18px;line-height:1.6;">
+              <li>Gửi trực tiếp file <code>index.html</code> qua Zalo / Google Drive cho cả lớp mở bằng trình duyệt.</li>
+              <li>Hoặc đưa file lên <strong>Netlify Drop</strong> / <strong>GitHub Pages</strong> để có 1 link <code>https://...</code> gửi mọi người bấm vào học ngay.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-primary" id="btnCloseShare">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm Modal -->
+  <div class="modal-backdrop hidden" id="confirmModal">
+    <div class="modal" style="max-width:430px;" role="dialog" aria-modal="true">
+      <h3 id="confirmTitle">Xác nhận</h3>
+      <p class="sub" id="confirmMsg" style="margin-bottom:4px;"></p>
+      <div class="modal-actions">
+        <button class="btn" id="btnConfirmCancel">Hủy</button>
+        <button class="btn btn-primary" id="btnConfirmOk">Đồng ý</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const QUESTIONS = [{"num":1,"chapter":1,"q":"Trí tuệ nhân tạo (AI) thường được định nghĩa là ngành khoa học máy tính liên quan đến điều gì?","opts":["Phát triển phần cứng máy tính tiên tiến","Tự động hóa các hành vi thông minh","Nghiên cứu về tâm lý học con người","Ứng dụng toán học trong kinh tế"],"ans":1,"exp":"Theo định nghĩa kinh điển (Luger & Stubblefield), AI là nhánh của khoa học máy tính liên quan đến việc tự động hóa các hành vi thông minh."},{"num":2,"chapter":1,"q":"Mục tiêu chính của trí tuệ nhân tạo KHÔNG bao gồm điều nào sau đây?","opts":["Đưa máy móc trở nên thông minh hơn","Phục vụ lợi ích cho con người","Thay thế hoàn toàn lao động con người trong mọi lĩnh vực","Khiến máy móc phát triển hòa bình và hỗ trợ lẫn nhau với con người"],"ans":2,"exp":"AI hướng tới hỗ trợ, nâng cao năng lực và phục vụ con người, không phải thay thế hoàn toàn lao động con người trong mọi lĩnh vực."},{"num":3,"chapter":1,"q":"Theo tài liệu, các định nghĩa về AI được chia thành mấy nhóm chính?","opts":["2","3","4","5"],"ans":2,"exp":"Theo Russell & Norvig, AI có 4 nhóm định nghĩa chính: (1) Suy nghĩ như con người, (2) Suy nghĩ hợp lý, (3) Hành động như con người, (4) Hành động hợp lý."},{"num":4,"chapter":1,"q":"Nhóm định nghĩa AI nào tập trung vào việc xây dựng hệ thống có khả năng suy nghĩ một cách logic và hợp lý?","opts":["Các hệ thống suy nghĩ (thông minh) như con người","Các hệ thống suy nghĩ một cách hợp lý","Các hệ thống hành động (thông minh) như con người","Các hệ thống hành động một cách hợp lý"],"ans":1,"exp":"Cách tiếp cận 'Suy nghĩ một cách hợp lý' (Thinking rationally) dựa trên các quy luật tư duy, logic hình thức và suy luận."},{"num":5,"chapter":1,"q":"Phép thử Turing được sử dụng để đánh giá điều gì?","opts":["Khả năng tính toán của máy tính","Khả năng bảo mật của hệ thống AI","Mức độ thông minh của máy tính thông qua hành vi tương tự con người","Hiệu suất của thuật toán học máy"],"ans":2,"exp":"Phép thử Turing kiểm tra xem máy tính có thể thể hiện hành vi giao tiếp thông minh khiến người thẩm vấn không phân biệt được với con người hay không."},{"num":6,"chapter":1,"q":"Ai là người đề xuất phép thử Turing?","opts":["John McCarthy","Alan Turing","Herbert Simon","Marvin Minsky"],"ans":1,"exp":"Alan Turing đề xuất phép thử này vào năm 1950 trong bài báo nổi tiếng 'Computing Machinery and Intelligence'."},{"num":7,"chapter":1,"q":"Trong phép thử Turing, người thẩm vấn KHÔNG được phép sử dụng phương tiện giao tiếp nào sau đây?","opts":["Văn bản viết","Câu hỏi","Giọng nói","Màn hình máy tính"],"ans":2,"exp":"Trong phép thử Turing truyền thống, giao tiếp chỉ diễn ra qua văn bản (bàn phím/màn hình) để loại bỏ yếu tố ngoại hình và giọng nói."},{"num":8,"chapter":1,"q":"Nhược điểm chính của phép thử Turing theo tài liệu là gì?","opts":["Quá dễ để máy tính vượt qua","Không phản ánh đầy đủ trí tuệ thực sự của máy móc, chỉ tập trung vào hành vi","Đòi hỏi người thẩm vấn phải có kiến thức chuyên sâu về AI","Chi phí thực hiện quá cao"],"ans":1,"exp":"Phép thử Turing chỉ đánh giá hành vi bắt chước bên ngoài, chưa kiểm chứng được máy móc có thực sự hiểu biết hay có ý thức như con người hay không."},{"num":9,"chapter":1,"q":"Hệ thống AI nào được xem là hệ thống giải quyết vấn đề tổng quát, mô phỏng chuỗi suy nghĩ của con người?","opts":["ELIZA","GPS (General Problem Solver)","Deep Blue","AlphaGo"],"ans":1,"exp":"GPS (General Problem Solver) do Allen Newell và Herbert Simon xây dựng năm 1959 nhằm mô phỏng quá trình tư duy giải quyết vấn đề của con người."},{"num":10,"chapter":1,"q":"Cách tiếp cận \"suy nghĩ hợp lý\" trong AI tập trung vào việc xây dựng hệ thống dựa trên nền tảng nào?","opts":["Mạng nơ-ron nhân tạo","Logic và lập luận","Dữ liệu lớn","Mô phỏng não bộ con người"],"ans":1,"exp":"Cách tiếp cận 'suy nghĩ hợp lý' xây dựng hệ thống dựa trên logic toán học, luật suy diễn và lập luận chặt chẽ."},{"num":11,"chapter":1,"q":"Theo tài liệu, ngôn ngữ lập trình nào KHÔNG được đề cập đến như một nền tảng của AI?","opts":["Lisp","Prolog","Python","Không có đáp án đúng"],"ans":2,"exp":"Theo đáp án đề cương môn KHDL&TTNT này, tài liệu gốc nhắc đến các ngôn ngữ AI cổ điển là Lisp và Prolog, không liệt kê Python như nền tảng lịch sử.","note":"Câu dễ nhầm: Trong thực tế hiện nay Python là ngôn ngữ phổ biến nhất cho AI/ML, nhưng theo đúng tài liệu lịch sử/đề cương gốc này, đáp án chuẩn là C (Python)."},{"num":12,"chapter":1,"q":"Giai đoạn nào được coi là \"giai đoạn tiền khởi đầu\" của AI?","opts":["1943-1955","1952-1969","1969-1979","1980 đến nay"],"ans":0,"exp":"1943–1955 là giai đoạn tiền khởi đầu (thai nghén AI): mô hình nơ-ron McCulloch & Pitts (1943), phép thử Turing (1950), ngay trước hội thảo Dartmouth (1956)."},{"num":13,"chapter":1,"q":"Sự kiện nào KHÔNG thuộc giai đoạn khởi đầu (1952-1969) của AI?","opts":["Đề xuất thuật ngữ \"Trí tuệ nhân tạo\"","Phát triển Perceptron","Ra đời chương trình ELIZA","Deep Blue đánh bại Garry Kasparov"],"ans":3,"exp":"Deep Blue đánh bại Garry Kasparov năm 1997. Trong khi đó: thuật ngữ AI (1956), Perceptron (1957–1958) và ELIZA (1966) đều thuộc giai đoạn 1952–1969."},{"num":14,"chapter":1,"q":"\"Mùa đông AI\" lần thứ nhất diễn ra trong khoảng thời gian nào?","opts":["1952-1969","1974-1980","1980-1988","1987-1993"],"ans":1,"exp":"Mùa đông AI lần thứ nhất diễn ra khoảng 1974–1980 (mùa đông AI lần thứ hai là khoảng 1987–1993)."},{"num":15,"chapter":1,"q":"Nguyên nhân chính dẫn đến giai đoạn \"mùa đông AI\" là gì?","opts":["Thiếu kinh phí nghiên cứu từ chính phủ","Sự xuất hiện của Internet và dữ liệu lớn","Những khó khăn trong việc hiện thực hóa các dự đoán lạc quan ban đầu, \"bùng nổ tổ hợp\" và hạn chế của cách tiếp cận đơn giản","Cạnh tranh gay gắt giữa các nhà nghiên cứu AI"],"ans":2,"exp":"Các kỳ vọng ban đầu quá lạc quan nhưng gặp giới hạn phần cứng, hiện tượng 'bùng nổ tổ hợp' và thuật toán quá đơn giản — cắt giảm kinh phí là hệ quả tiếp theo."},{"num":16,"chapter":1,"q":"Hệ thống chuyên gia (Expert Systems) trở nên phổ biến trong giai đoạn nào của lịch sử AI?","opts":["Giai đoạn khởi đầu (1952-1969)","Giai đoạn trầm lắng (1974-1980)","Hệ thống dựa trên tri thức (1969-1979)","Trí tuệ nhân tạo có sản phẩm thương mại (1980 đến nay)"],"ans":2,"exp":"Giai đoạn 'Hệ thống dựa trên tri thức (1969–1979)' đánh dấu sự chuyển hướng sang tri thức chuyên ngành, cho ra đời các hệ chuyên gia nổi tiếng như DENDRAL, MYCIN.","note":"Lưu ý: Giai đoạn 1969–1979 là nơi hình thành & phổ biến mô hình hệ chuyên gia trong nghiên cứu; sang thập niên 1980 hệ chuyên gia mới bùng nổ thương mại hóa (như XCON)."},{"num":17,"chapter":1,"q":"Chương trình máy tính nào đầu tiên đánh bại nhà vô địch cờ vua thế giới?","opts":["Logic Theorist","GPS","Deep Blue","AlphaGo"],"ans":2,"exp":"Deep Blue của IBM đánh bại nhà vô địch cờ vua thế giới Garry Kasparov vào năm 1997. (AlphaGo thi đấu cờ vây năm 2016)."},{"num":18,"chapter":1,"q":"Robot nào được xem là robot đầu tiên được cấp quyền công dân?","opts":["ASIMO","Shakey","Kismet","Sophia"],"ans":3,"exp":"Robot hình người Sophia (Hanson Robotics) được Ả Rập Xê Út cấp quyền công dân vào tháng 10/2017."},{"num":19,"chapter":1,"q":"Xu hướng phát triển AI nào được nhấn mạnh từ giai đoạn 2001 đến nay?","opts":["Tập trung vào thuật toán phức tạp","Dựa trên tri thức chuyên gia","Dựa trên dữ liệu lớn và học máy","Mô phỏng hoàn toàn nhận thức con người"],"ans":2,"exp":"Từ sau 2001, sự bùng nổ của dữ liệu lớn (Big Data), năng lực tính toán (GPU) và học máy/học sâu trở thành động lực chính của AI hiện đại."},{"num":20,"chapter":1,"q":"Mô hình ngôn ngữ tự nhiên GPT-3 được phát hành vào năm nào?","opts":["2019","2020","2022","2023"],"ans":1,"exp":"OpenAI phát hành GPT-3 (175 tỷ tham số) vào tháng 6 năm 2020. (ChatGPT/GPT-3.5 ra mắt cuối 2022, GPT-4 năm 2023)."},{"num":21,"chapter":2,"q":"Khoa học dữ liệu là gì?","opts":["Một lĩnh vực nghiên cứu về toán học và thống kê","Một lĩnh vực nghiên cứu về dữ liệu và cách khai thác thông tin từ chúng","Một ngành khoa học chỉ liên quan đến máy tính","Một ngành khoa học chỉ sử dụng các phương pháp nghiên cứu lý thuyết"],"ans":1,"exp":"Khoa học dữ liệu (Data Science) nghiên cứu về dữ liệu và kết hợp nhiều phương pháp để trích xuất thông tin, tri thức hữu ích từ dữ liệu."},{"num":22,"chapter":2,"q":"Dữ liệu nào dưới đây được xem là dữ liệu có cấu trúc?","opts":["Video đánh giá sản phẩm","Email (người gửi, người nhận, nội dung)","Lịch sử giao dịch của khách hàng (ngày, sản phẩm, số tiền)","Bài đăng trên mạng xã hội"],"ans":2,"exp":"Lịch sử giao dịch được tổ chức theo hàng/cột với các trường rõ ràng (ngày, sản phẩm, số tiền). Video và bài đăng là dữ liệu phi cấu trúc; email thường xếp vào bán cấu trúc."},{"num":23,"chapter":2,"q":"Kỹ thuật nào dưới đây không phải là phương pháp phân tích dữ liệu không cấu trúc?","opts":["Xử lý ngôn ngữ tự nhiên (NLP)","Phân tích hồi quy","Thị giác máy tính","Chuyển đổi giọng nói thành văn bản"],"ans":1,"exp":"Phân tích hồi quy áp dụng cho dữ liệu định lượng có cấu trúc. NLP (văn bản), thị giác máy tính (ảnh/video) và nhận dạng giọng nói (âm thanh) đều xử lý dữ liệu không cấu trúc."},{"num":24,"chapter":2,"q":"Đâu là dữ liệu không cấu trúc?","opts":["Cơ sở dữ liệu khách hàng","Bài đăng trên mạng xã hội","Dữ liệu giao dịch","Dữ liệu nhân sự"],"ans":1,"exp":"Bài đăng mạng xã hội gồm văn bản tự do, hình ảnh, video, emoji không theo cấu trúc bảng cố định."},{"num":25,"chapter":2,"q":"Các nhà khoa học dữ liệu cần kết hợp các kỹ năng nào để phân tích dữ liệu hiệu quả?","opts":["Chỉ cần kỹ năng lập trình","Kỹ năng lập trình, kiến thức toán học và thống kê, kiến thức chuyên ngành","Kỹ năng giao tiếp và kỹ năng quản lý dự án","Kiến thức về dữ liệu và kỹ năng bán hàng"],"ans":1,"exp":"3 trụ cột kinh điển của Data Scientist là: Khoa học máy tính/lập trình, Toán & Thống kê, và Kiến thức chuyên ngành (Domain Knowledge)."},{"num":26,"chapter":2,"q":"Dữ liệu nào dưới đây được coi là dữ liệu sơ cấp?","opts":["Dữ liệu đã được thu thập từ nghiên cứu trước đó","Dữ liệu có sẵn từ các báo cáo nghiên cứu","Dữ liệu lấy từ các nguồn công cộng trên internet","Dữ liệu do chính người nghiên cứu làm thí nghiệm xác định được"],"ans":3,"exp":"Dữ liệu sơ cấp (primary data) do chính người nghiên cứu trực tiếp thu thập qua thí nghiệm, khảo sát, đo đạc; ba đáp án còn lại là dữ liệu thứ cấp."},{"num":27,"chapter":2,"q":"Dữ liệu trùng lặp có thể gây ra vấn đề gì trong phân tích dữ liệu?","opts":["Làm tăng độ phức tạp tính toán và thời gian xử lý","Tăng độ chính xác của mô hình","Tăng tốc độ học tập của mô hình","Tăng khả năng phân tích dữ liệu"],"ans":0,"exp":"Dữ liệu trùng lặp làm tăng dung lượng, tốn thời gian/tài nguyên xử lý và có thể gây thiên lệch (bias) cho kết quả thống kê và mô hình."},{"num":28,"chapter":2,"q":"Đâu không phải là phương pháp xử lý dữ liệu thiếu?","opts":["Loại bỏ toàn bộ cột chứa giá trị thiếu","Điền giá trị thiếu bằng giá trị trung bình của cột","Điền “0” vào vị trí giá trị thiếu","Loại bỏ toàn bộ hàng chứa giá trị thiếu"],"ans":0,"exp":"Việc xóa toàn bộ một cột chỉ vì có chứa giá trị thiếu dễ làm mất hoàn toàn thông tin của thuộc tính đó (thông thường chỉ cân nhắc xóa cột khi tỷ lệ thiếu quá lớn và cột không quan trọng).","note":"Câu có tranh luận trong tài liệu: Thực tế kỹ thuật vẫn có dropna(axis=1) nếu cột thiếu quá nhiều, và điền '0' cũng chỉ hợp lý khi số 0 mang nghĩa thực tế. Theo hướng đề cương cơ bản này, đáp án được chọn nhiều nhất là A (loại bỏ toàn bộ cột chỉ vì chứa giá trị thiếu)."},{"num":29,"chapter":2,"q":"Phương pháp nào không được sử dụng để xử lý dữ liệu ngoại lai?","opts":["Loại bỏ các giá trị ngoại lai nếu không có giá trị thông tin","Điền giá trị ngoại lai bằng giá trị trung bình của dữ liệu","Tách các giá trị ngoại lai ra thành nhóm riêng biệt","Điền giá trị ngoại lai bằng giá trị lớn nhất của dữ liệu"],"ans":3,"exp":"Thay ngoại lai bằng giá trị lớn nhất (max) không giảm được sự cực đoan mà còn làm sai lệch phân phối dữ liệu nghiêm trọng hơn."},{"num":30,"chapter":2,"q":"Loại biểu đồ nào thường được dùng để kiểm tra mối quan hệ giữa 2 biến liên tục nhằm phát hiện mối liên hệ tuyến tính hoặc phi tuyến?","opts":["Biểu đồ phân tán (Scatter plot)","Biểu đồ tần suất (Histogram)","Biểu đồ tương quan (Correlogram)","Biểu đồ hộp (Boxplot)"],"ans":0,"exp":"Biểu đồ phân tán (Scatter plot) biểu diễn từng cặp (X, Y) trên hệ trục tọa độ, giúp nhìn rõ xu hướng tuyến tính, phi tuyến và các điểm ngoại lai giữa 2 biến liên tục."},{"num":31,"chapter":2,"q":"Khai phá dữ liệu được hiểu như thế nào là đúng theo các phương án dưới đây?","opts":["Quá trình thu thập dữ liệu từ nhiều nguồn khác nhau.","Quá trình làm sạch và chuẩn hóa dữ liệu.","Quá trình tìm kiếm thông tin hữu ích từ dữ liệu.","Quá trình lưu trữ và quản lý dữ liệu."],"ans":2,"exp":"Khai phá dữ liệu (Data Mining) là quá trình trích xuất, phát hiện các mẫu, quy luật và tri thức hữu ích từ tập dữ liệu lớn."},{"num":32,"chapter":2,"q":"Kỹ thuật nào sau đây không phải là kỹ thuật khai phá dữ liệu?","opts":["Phân lớp (Classification)","Hồi quy (Regression)","Trực quan hóa (Visualization)","Gom cụm (Clustering)"],"ans":2,"exp":"Trực quan hóa dùng để biểu diễn/trình bày kết quả, không phải kỹ thuật/thuật toán khai phá dữ liệu lõi như phân lớp, hồi quy hay gom cụm."},{"num":33,"chapter":2,"q":"Công cụ nào sau đây thường được sử dụng trong khai phá dữ liệu?","opts":["Microsoft Word","Adobe Photoshop","Python","Google Chrome"],"ans":2,"exp":"Python là ngôn ngữ/công cụ phổ biến hàng đầu trong khai phá dữ liệu với hệ sinh thái thư viện như Pandas, Scikit-learn, NumPy."},{"num":34,"chapter":2,"q":"Biện pháp nào sau đây giúp bảo vệ dữ liệu khỏi tấn công mạng?","opts":["Sao lưu dữ liệu định kỳ","Mã hóa dữ liệu","Phân quyền truy cập","Tất cả các đáp án trên"],"ans":3,"exp":"Bảo mật dữ liệu toàn diện cần kết hợp cả sao lưu định kỳ, mã hóa dữ liệu và phân quyền truy cập chặt chẽ."},{"num":35,"chapter":2,"q":"Hệ quản trị CSDL (DBMS) có vai trò nào theo phương án dưới đây là phù hợp nhất?","opts":["Tạo ra dữ liệu.","Phân tích dữ liệu.","Quản lý và đảm bảo an toàn cho dữ liệu.","Thu thập dữ liệu từ internet."],"ans":2,"exp":"DBMS (Database Management System) có vai trò lưu trữ, tổ chức, quản lý truy cập và đảm bảo an toàn/toàn vẹn cho dữ liệu."},{"num":36,"chapter":2,"q":"Khóa chính trong CSDL quan hệ có đặc điểm gì là đúng theo phương án dưới đây?","opts":["Có thể trùng lặp.","Xác định duy nhất một bản ghi.","Không bắt buộc.","Luôn là số tự động tăng."],"ans":1,"exp":"Khóa chính (Primary Key) phải duy nhất (UNIQUE) và không rỗng (NOT NULL) để định danh duy nhất từng bản ghi trong bảng."},{"num":37,"chapter":2,"q":"Trong cơ sở dữ liệu quan hệ, khóa ngoại (foreign key) được sử dụng để:","opts":["Xác định duy nhất một bản ghi trong một bảng.","Liên kết một bảng với chính nó.","Tham chiếu đến khóa chính của một bảng khác.","Tạo chỉ mục cho bảng."],"ans":2,"exp":"Khóa ngoại (Foreign Key) tạo liên kết và đảm bảo toàn vẹn tham chiếu giữa các bảng bằng cách tham chiếu tới khóa chính (hoặc khóa duy nhất) của bảng khác."},{"num":38,"chapter":2,"q":"Chỉ mục trong CSDL có tác dụng gì?","opts":["Tăng tốc độ truy vấn.","Giảm dung lượng lưu trữ.","Mã hóa dữ liệu.","Phân quyền truy cập."],"ans":0,"exp":"Chỉ mục (Index) giúp hệ quản trị CSDL tìm kiếm bản ghi nhanh hơn rất nhiều (đổi lại tốn thêm một phần dung lượng lưu trữ)."},{"num":39,"chapter":2,"q":"Phương pháp nào sau đây không được đề cập trong nội dung bảo mật dữ liệu?","opts":["Mã hóa dữ liệu.","Quản lý quyền truy cập.","Sao lưu và phục hồi dữ liệu.","Nén dữ liệu."],"ans":3,"exp":"Nén dữ liệu nhằm giảm dung lượng lưu trữ hoặc tăng tốc truyền tải, không phải biện pháp bảo mật dữ liệu."},{"num":40,"chapter":2,"q":"Ngôn ngữ SQL được hiểu dùng để làm gì theo phương án dưới đây là đúng?","opts":["Lập trình web.","Thiết kế giao diện.","Thao tác với CSDL quan hệ.","Phân tích dữ liệu."],"ans":2,"exp":"SQL (Structured Query Language) là ngôn ngữ chuẩn dùng để truy vấn, thêm, sửa, xóa và quản lý cơ sở dữ liệu quan hệ."},{"num":41,"chapter":3,"q":"Thư viện nào sau đây trong Python được sử dụng để xử lý dữ liệu dạng bảng?","opts":["NumPy","Pandas","Matplotlib","Seaborn"],"ans":1,"exp":"Pandas cung cấp cấu trúc DataFrame (bảng) và Series (chuỗi/cột) chuyên dụng để xử lý và làm sạch dữ liệu dạng bảng."},{"num":42,"chapter":3,"q":"Bước nào sau đây không phải là bước trong quy trình phân tích dữ liệu?","opts":["Hiểu vấn đề","Thu thập dữ liệu","Xây dựng mô hình","Trình bày kết quả."],"ans":2,"exp":"Quy trình phân tích dữ liệu cơ bản (Data Analysis) gồm: Hiểu vấn đề → Thu thập → Làm sạch/Chuẩn bị → Phân tích → Trình bày kết quả. 'Xây dựng mô hình' thuộc quy trình Học máy / Khoa học dữ liệu dự đoán.","note":"Phân biệt rõ: Trong Data Science / AI có bước Xây dựng mô hình, nhưng câu hỏi hỏi riêng quy trình Phân tích dữ liệu (Data Analysis) nên đáp án là C."},{"num":43,"chapter":3,"q":"Kỹ thuật nào sau đây được sử dụng trong phân tích dự đoán?","opts":["Tính toán các thống kê mô tả","Sử dụng các mô hình học máy","Phân tích mối quan hệ giữa các biến","Tìm hiểu nguyên nhân dẫn đến một sự kiện"],"ans":1,"exp":"Phân tích dự đoán (Predictive Analytics) dùng các mô hình học máy và thống kê dự đoán để ước lượng kết quả trong tương lai. (A: mô tả; C, D: chẩn đoán/khám phá)."},{"num":44,"chapter":3,"q":"Framework nào sau đây được phát triển bởi Google?","opts":["TensorFlow","PyTorch","Spark","Hadoop"],"ans":0,"exp":"TensorFlow do Google phát triển. (PyTorch của Meta/Facebook; Apache Spark và Apache Hadoop thuộc Apache Software Foundation)."},{"num":45,"chapter":3,"q":"Google Colab là gì?","opts":["Ngôn ngữ lập trình","Thư viện Python","Nền tảng đám mây","Môi trường lập trình cục bộ"],"ans":2,"exp":"Google Colab (Colaboratory) là nền tảng notebook đám mây miễn phí của Google cho phép viết và chạy mã Python trực tiếp trên trình duyệt."},{"num":46,"chapter":3,"q":"Lệnh nào sau đây được sử dụng để cài đặt thư viện trong Google Colab?","opts":["!pip install","!conda install","!install.packages","!apt-get install"],"ans":0,"exp":"Trong Google Colab, dùng tiền tố `!` để chạy lệnh shell và `pip install <ten_thu_vien>` để cài gói Python."},{"num":47,"chapter":3,"q":"Ưu điểm của việc sử dụng Google Colab là gì?","opts":["Miễn phí","Hỗ trợ GPU/TPU","Dễ dàng chia sẻ","Tất cả các đáp án trên"],"ans":3,"exp":"Google Colab miễn phí (bản cơ bản), có hỗ trợ tăng tốc phần cứng GPU/TPU và dễ dàng chia sẻ qua Google Drive."},{"num":48,"chapter":3,"q":"Thư viện NumPy trong Python được sử dụng để làm gì?","opts":["Xử lý dữ liệu dạng bảng","Tính toán hiệu quả","Trực quan hóa dữ liệu","Xây dựng mô hình học máy"],"ans":1,"exp":"NumPy chuyên về mảng nhiều chiều (`ndarray`) và tính toán số học/đại số tuyến tính hiệu năng cao."},{"num":49,"chapter":3,"q":"Thư viện Seaborn trong Python được sử dụng để làm gì?","opts":["Xử lý dữ liệu dạng bảng","Tính toán hiệu quả","Trực quan hóa dữ liệu nâng cao","Xây dựng mô hình học máy"],"ans":2,"exp":"Seaborn được xây dựng trên nền Matplotlib để vẽ các biểu đồ thống kê đẹp mắt và trực quan hóa dữ liệu nâng cao."},{"num":50,"chapter":3,"q":"Pandas hỗ trợ thao tác với dữ liệu dạng bảng (DataFrame) và chuỗi thời gian (Series).","opts":["Đúng","Sai"],"ans":0,"exp":"Chính xác! Hai cấu trúc dữ liệu cốt lõi của Pandas là `DataFrame` (2 chiều, dạng bảng) và `Series` (1 chiều, có thể biểu diễn chuỗi thời gian)."},{"num":51,"chapter":3,"q":"K-means là thuật toán thuộc loại nào?","opts":["Học có giám sát","Học không giám sát","Học tăng cường","Học sâu"],"ans":1,"exp":"K-means là thuật toán phân cụm (clustering) thuộc Học không giám sát (Unsupervised Learning) vì dữ liệu không có nhãn."},{"num":52,"chapter":3,"q":"Hồi quy Logistic thường được sử dụng cho bài toán nào?","opts":["Phân loại nhị phân","Phân loại đa lớp","Hồi quy","Phân cụm"],"ans":0,"exp":"Mặc dù có tên là 'Hồi quy', Logistic Regression kinh điển dùng hàm sigmoid để giải bài toán phân loại nhị phân (0/1, Có/Không)."},{"num":53,"chapter":3,"q":"Phân tích kết quả bao gồm những hoạt động nào?","opts":["So sánh với kết quả thực tế","Đánh giá mô hình dựa trên các chỉ số","Cả A và B","Không có đáp án đúng"],"ans":2,"exp":"Phân tích kết quả mô hình cần cả việc đối chiếu dự đoán với thực tế và tính toán các chỉ số đánh giá (Accuracy, F1, MSE, R²...)."},{"num":54,"chapter":3,"q":"Vấn đề quá khớp (Overfitting) xảy ra khi nào?","opts":["Mô hình học quá chi tiết trên tập huấn luyện, kém hiệu quả trên dữ liệu mới","Mô hình không đủ phức tạp để nắm bắt các quy luật trong dữ liệu","Cả A và B","Không có đáp án đúng"],"ans":0,"exp":"Overfitting xảy ra khi mô hình 'học vẹt' cả nhiễu trên tập huấn luyện nên sai số train thấp nhưng kém tổng quát hóa trên dữ liệu mới. (B là Underfitting)."},{"num":55,"chapter":3,"q":"Độ chính xác (accuracy) là chỉ số đánh giá hiệu suất mô hình cho bài toán nào?","opts":["Phân loại","Hồi quy","Cả A và B","Không có đáp án đúng"],"ans":0,"exp":"Accuracy đo tỷ lệ dự đoán đúng nhãn trên tổng số mẫu, là chỉ số dành cho bài toán phân loại (Classification)."},{"num":56,"chapter":3,"q":"Sai số bình phương trung bình (MSE) là chỉ số đánh giá hiệu suất mô hình cho bài toán nào?","opts":["Phân loại","Hồi quy","Cả A và B","Không có đáp án đúng"],"ans":1,"exp":"MSE (Mean Squared Error) đo trung bình bình phương chênh lệch giữa giá trị thực tế và dự đoán, dùng cho bài toán hồi quy (Regression)."},{"num":57,"chapter":3,"q":"K láng giềng gần nhất (KNN) là thuật toán thuộc loại nào?","opts":["Học có giám sát","Học không giám sát","Học tăng cường","Học sâu"],"ans":0,"exp":"KNN (K-Nearest Neighbors) là thuật toán Học có giám sát, sử dụng được cho cả phân loại lẫn hồi quy. (Đừng nhầm với K-means không giám sát!)."},{"num":58,"chapter":3,"q":"Ý tưởng chính của SVM là gì?","opts":["Tìm một siêu phẳng tối ưu để phân tách dữ liệu","Xây dựng một cây quyết định","Sử dụng mạng nơ-ron","Không có đáp án đúng"],"ans":0,"exp":"SVM (Support Vector Machine) tìm siêu phẳng (hyperplane) tối ưu sao cho khoảng cách/lề (margin) đến các điểm dữ liệu gần nhất của hai lớp là lớn nhất."},{"num":59,"chapter":3,"q":"Mạng nơ-ron tích chập (CNN) được thiết kế đặc biệt để xử lý dữ liệu nào?","opts":["Dữ liệu văn bản","Dữ liệu hình ảnh","Dữ liệu âm thanh","Dữ liệu chuỗi thời gian"],"ans":1,"exp":"CNN (Convolutional Neural Network) sử dụng các bộ lọc tích chập để trích xuất đặc trưng không gian, chuyên biệt cho xử lý hình ảnh/thị giác máy tính."},{"num":60,"chapter":3,"q":"Hàm kích hoạt (Activation Function) có vai trò gì trong mạng nơ-ron nhân tạo?","opts":["Quyết định tín hiệu nào sẽ được truyền qua mạng","Tính toán sai số giữa đầu ra dự đoán và giá trị thực tế","Điều chỉnh trọng số","Tất cả các đáp án trên"],"ans":0,"exp":"Hàm kích hoạt (ReLU, Sigmoid, Tanh...) quyết định mức tín hiệu truyền đi và tạo tính phi tuyến cho mạng. (B là hàm mất mát Loss; C là bộ tối ưu/Backpropagation)."},{"num":61,"chapter":4,"q":"Vai trò chính của Kỹ sư câu lệnh là gì?","opts":["Tạo ra các ứng dụng di động","Quản lý cơ sở dữ liệu của doanh nghiệp","Thiết kế và tối ưu hóa câu lệnh nhằm giúp LLMs thực hiện tác vụ chính xác theo yêu cầu của người dùng","Phát triển phần cứng cho máy tính"],"ans":2,"exp":"Prompt Engineer thiết kế, thử nghiệm và tối ưu hóa câu lệnh (prompt) để mô hình ngôn ngữ lớn (LLMs) trả về kết quả chính xác và đúng định dạng."},{"num":62,"chapter":4,"q":"Trong việc xây dựng câu lệnh, việc xác định mục tiêu và ngữ cảnh có tác dụng?","opts":["Giúp mô hình tính toán nhanh hơn","Xác định rõ ràng yêu cầu và điều chỉnh giọng văn, định dạng cho phù hợp với đối tượng sử dụng","Giảm chi phí phần cứng","Tăng tốc độ truy vấn cơ sở dữ liệu"],"ans":1,"exp":"Mục tiêu và ngữ cảnh giúp mô hình hiểu chính xác cần làm gì, cho ai xem và trình bày theo giọng văn/định dạng nào."},{"num":63,"chapter":4,"q":"Trong quá trình xây dựng câu lệnh, bước đầu tiên cần thực hiện là gì?","opts":["Lựa chọn từ khóa và cấu trúc câu lệnh","Đánh giá kết quả đầu ra","Thử nghiệm với mô hình","Xác định mục tiêu và ngữ cảnh của câu lệnh"],"ans":3,"exp":"Luôn bắt đầu bằng việc xác định rõ mục tiêu cần đạt và ngữ cảnh trước khi chọn từ khóa, cấu trúc, thử nghiệm và đánh giá."},{"num":64,"chapter":4,"q":"Trong xây dựng câu lệnh, “từ khóa” được xem là gì?","opts":["Phần mở đầu của câu lệnh","Tên gọi của các mô hình ngôn ngữ lớn","Công cụ đo lường hiệu suất của mô hình","Thành phần giúp mô hình xác định yêu cầu cần thực hiện"],"ans":3,"exp":"Từ khóa (keywords) giúp mô hình định hướng rõ chủ đề, hành động và trọng tâm yêu cầu cần thực hiện."},{"num":65,"chapter":4,"q":"Cấu trúc câu lệnh hiệu quả nên bao gồm những thành phần nào sau đây?","opts":["Chỉ dẫn, chủ đề/nội dung, định dạng yêu cầu và thông tin ngữ cảnh","Tên người dùng, mật khẩu và địa chỉ IP","Các lệnh SQL cơ bản","Hình ảnh và video minh họa"],"ans":0,"exp":"Một prompt hiệu quả gồm 4 thành phần cốt lõi: chỉ dẫn (instruction), chủ đề/dữ liệu đầu vào, định dạng đầu ra mong muốn và ngữ cảnh."},{"num":66,"chapter":4,"q":"Trong quá trình tối ưu hóa câu lệnh, “constraint prompting” nhằm mục đích gì?","opts":["Tăng độ ngẫu nhiên của kết quả","Đặt ra các ràng buộc hoặc giới hạn cho kết quả đầu ra như độ dài, định dạng hay các từ khóa cụ thể","Loại bỏ hoàn toàn các từ khóa không cần thiết","Tạo các câu lệnh ngắn gọn mà không cần thông tin bổ sung"],"ans":1,"exp":"Constraint prompting (đặt ràng buộc) kiểm soát đầu ra bằng các giới hạn cụ thể như số từ, cấu trúc bảng/JSON, giọng văn hoặc từ khóa bắt buộc/bị cấm."},{"num":67,"chapter":4,"q":"Tác dụng của việc sử dụng “few-shot prompting” là gì?","opts":["Giảm chi phí tính toán","Tăng thời gian xử lý của mô hình","Cung cấp các ví dụ mẫu giúp mô hình hiểu rõ định dạng và phong cách mong muốn","Giảm số lượng từ khóa cần sử dụng"],"ans":2,"exp":"Few-shot prompting đưa vào một vài ví dụ mẫu (cặp input → output) để mô hình bắt chước chính xác định dạng, logic và phong cách."},{"num":68,"chapter":4,"q":"Tại sao có thể nói rằng kỹ năng Prompt Engineering trở thành “kỹ năng không thể thiếu” trong kỷ nguyên AI?","opts":["Vì nó giúp giảm chi phí phần cứng","Vì nó là cầu nối giữa con người và các mô hình ngôn ngữ lớn, tối ưu hóa hiệu suất và độ chính xác của ứng dụng AI","Vì nó thay thế hoàn toàn việc sử dụng ngôn ngữ tự nhiên","Vì nó đảm bảo an ninh mạng cho doanh nghiệp"],"ans":1,"exp":"Prompt Engineering giúp con người giao tiếp hiệu quả với LLM, khai thác tối đa khả năng và nâng cao chất lượng đầu ra của AI."},{"num":69,"chapter":4,"q":"Trong lĩnh vực Prompt Engineering, “role prompting” đề cập đến kỹ thuật nào?","opts":["Sử dụng các tham số kỹ thuật để tăng độ chính xác của mô hình","Yêu cầu mô hình đóng vai một nhân vật cụ thể để điều chỉnh phong cách và giọng văn của câu trả lời","Sử dụng công cụ quản lý và lưu trữ các câu lệnh","Tạo ra các câu lệnh ngẫu nhiên để kiểm tra hiệu quả mô hình"],"ans":1,"exp":"Role prompting (giao vai) yêu cầu LLM nhập vai (ví dụ: chuyên gia y tế, giáo viên, luật sư...) để trả lời phù hợp chuyên môn và giọng điệu."},{"num":70,"chapter":4,"q":"Tại sao việc cung cấp đầy đủ ngữ cảnh cho câu lệnh lại quan trọng khi tương tác với mô hình ngôn ngữ?","opts":["Giúp mô hình giảm độ phức tạp trong quá trình tính toán","Giúp mô hình tăng tốc độ xử lý dữ liệu","Giúp mô hình hiểu rõ đối tượng, mục đích và yêu cầu cụ thể của tác vụ","Giúp mô hình tránh được lỗi kỹ thuật trong quá trình huấn luyện"],"ans":2,"exp":"Ngữ cảnh đầy đủ giảm tính mơ hồ, giúp mô hình nắm rõ đối tượng độc giả, mục đích và phạm vi nhiệm vụ."},{"num":71,"chapter":4,"q":"Prompt Engineer đóng vai trò gì trong việc khai thác sức mạnh của mô hình ngôn ngữ lớn?","opts":["Quản lý tài chính dự án","Thiết kế và tối ưu hóa câu lệnh","Bảo trì phần cứng máy tính","Phân tích đối thủ cạnh tranh"],"ans":1,"exp":"Nhiệm vụ cốt lõi của Prompt Engineer là thiết kế, đánh giá và tối ưu hóa câu lệnh."},{"num":72,"chapter":4,"q":"Loại hình sáng tạo văn bản nào mà Prompt Engineer có thể thực hiện?","opts":["Thiết kế đồ họa","Lập trình web","Quản lý dự án","Kể chuyện"],"ans":3,"exp":"Trong các phương án, chỉ có 'Kể chuyện' là loại hình sáng tạo văn bản (content/creative writing)."},{"num":73,"chapter":4,"q":"Khi viết kịch bản phim, Prompt Engineer có thể hỗ trợ những gì?","opts":["Chọn diễn viên","Thiết kế âm thanh","Viết lời thoại nhân vật","Quản lý ngân sách"],"ans":2,"exp":"LLM giỏi sinh và chỉnh sửa nội dung văn bản như lời thoại nhân vật, cốt truyện, cảnh quay."},{"num":75,"chapter":4,"q":"Kỹ thuật Prompt Engineering nào giúp mô hình tạo ra câu chuyện mạch lạc?","opts":["Giới hạn độ dài","Ràng buộc về từ ngữ","Thiết lập bối cảnh và nhân vật","Chỉ định giọng văn"],"ans":2,"exp":"Thiết lập rõ bối cảnh (thời gian, địa điểm, tình huống) và nhân vật giúp câu chuyện có xương sống logic và mạch lạc."},{"num":76,"chapter":4,"q":"Điều gì cần cung cấp để mô hình viết theo phong cách của một tác giả nổi tiếng?","opts":["Mô tả nhân vật","Yêu cầu phong cách cụ thể","Xây dựng tình huống khởi đầu","Giới hạn độ dài"],"ans":1,"exp":"Cần chỉ rõ yêu cầu phong cách viết cụ thể (hoặc tên tác giả/đặc điểm văn phong) để mô hình mô phỏng đúng giọng điệu."},{"num":77,"chapter":4,"q":"Loại ràng buộc nào kích thích sáng tạo khi tạo văn bản?","opts":["Giới hạn độ dài","Thiết lập bối cảnh","Mô tả nhân vật","Chỉ định giọng văn"],"ans":0,"exp":"Trong các lựa chọn trên, 'giới hạn độ dài' là dạng ràng buộc (constraint) buộc mô hình cô đọng và lựa chọn ý tưởng sáng tạo hơn trong khuôn khổ.","note":"Từ khóa nhận diện: đề hỏi 'Loại ràng buộc nào...' → chọn A (Giới hạn độ dài)."},{"num":78,"chapter":4,"q":"Kỹ thuật nào hướng dẫn mô hình đóng vai một nhân vật cụ thể?","opts":["Sử dụng ràng buộc","Cung cấp thông tin nền","Giới hạn độ dài","Giao vai"],"ans":3,"exp":"'Giao vai' chính là tên tiếng Việt của kỹ thuật Role Prompting."},{"num":79,"chapter":4,"q":"Trong dịch thuật, điều gì cần xác định rõ trong câu lệnh cơ bản nhất?","opts":["Phong cách dịch","Ngôn ngữ nguồn và ngôn ngữ đích","Lĩnh vực chuyên ngành","Ngữ cảnh"],"ans":1,"exp":"Yêu cầu tối thiểu/cơ bản nhất của mọi câu lệnh dịch thuật là xác định rõ dịch từ ngôn ngữ nào (nguồn) sang ngôn ngữ nào (đích)."},{"num":80,"chapter":4,"q":"Để có bản dịch phù hợp với ngữ cảnh, có thể chỉ định điều gì?","opts":["Phong cách","Độ dài văn bản","Số lượng từ","Kích thước font chữ"],"ans":0,"exp":"Chỉ định phong cách dịch (trang trọng, thân mật, học thuật, quảng cáo...) giúp bản dịch phù hợp với tình huống và ngữ cảnh sử dụng."},{"num":81,"chapter":4,"q":"Khi dịch văn bản chuyên ngành, điều gì giúp cải thiện độ chính xác?","opts":["Sử dụng phong cách thân mật","Giới hạn số lượng từ","Cung cấp thêm ngữ cảnh hoặc từ khóa chuyên ngành","Dịch lặp đi lặp lại"],"ans":2,"exp":"Cung cấp ngữ cảnh lĩnh vực và bảng thuật ngữ/từ khóa chuyên ngành giúp tránh dịch sai nghĩa đa nghĩa."},{"num":82,"chapter":4,"q":"Mục đích của tóm tắt văn bản là gì?","opts":["Làm ngắn văn bản","Thay đổi ý nghĩa của văn bản","Rút gọn văn bản nhưng vẫn giữ thông tin quan trọng","Thêm thông tin mới vào văn bản"],"ans":2,"exp":"Tóm tắt tốt phải vừa ngắn gọn vừa bảo toàn chính xác các thông tin, luận điểm cốt lõi của văn bản gốc."},{"num":83,"chapter":4,"q":"Điều gì có thể yêu cầu khi chỉ định độ dài tóm tắt?","opts":["Số lượng hình ảnh","Số lượng tiêu đề","Số từ, số câu, hoặc tỷ lệ phần trăm so với văn bản gốc","Kích thước font chữ"],"ans":2,"exp":"Độ dài bản tóm tắt thường được ràng buộc bằng số từ, số câu hoặc tỷ lệ phần trăm so với độ dài gốc."},{"num":84,"chapter":4,"q":"Loại tóm tắt nào tập trung vào những ý tưởng quan trọng nhất?","opts":["Tóm tắt khái quát","Tóm tắt tập trung vào ý chính","Tóm tắt theo chủ đề","Tóm tắt trích đoạn"],"ans":1,"exp":"Tóm tắt tập trung vào ý chính chắt lọc trực tiếp những ý tưởng, kết luận quan trọng nhất."},{"num":85,"chapter":4,"q":"Ứng dụng nào của tóm tắt văn bản giúp nắm bắt ý chính nhanh chóng?","opts":["Tạo nội dung dài","Xử lý thông tin quá tải","Viết sách","Soạn email"],"ans":1,"exp":"Tóm tắt giúp giảm tải khi phải tiếp cận lượng tài liệu, tin tức, báo cáo lớn trong thời gian ngắn."},{"num":86,"chapter":4,"q":"Trong phân tích dữ liệu, Prompt Engineer có thể yêu cầu mô hình làm gì?","opts":["Thiết kế giao diện người dùng","Lập trình ứng dụng","Phân tích cảm xúc","Quản lý dự án"],"ans":2,"exp":"Phân tích cảm xúc (sentiment analysis — tích cực/tiêu cực/trung tính trên bình luận, đánh giá) là tác vụ phân tích dữ liệu văn bản rất phổ biến của LLM."},{"num":87,"chapter":5,"q":"Bước đầu tiên trong quy trình thực hiện một dự án AI đơn giản là gì?","opts":["Thu thập dữ liệu.","Lựa chọn bài toán.","Xây dựng mô hình.","Đánh giá mô hình."],"ans":1,"exp":"Trước khi thu thập dữ liệu hay chọn thuật toán, cần lựa chọn và xác định rõ bài toán cần giải quyết."},{"num":88,"chapter":5,"q":"Thư viện nào sau đây thường được sử dụng để triển khai các mô hình AI?","opts":["Microsoft Word.","Adobe Photoshop.","TensorFlow.","Google Chrome."],"ans":2,"exp":"TensorFlow là thư viện/framework mã nguồn mở phổ biến để xây dựng, huấn luyện và triển khai mô hình AI/Deep Learning."},{"num":89,"chapter":5,"q":"Mục đích chính của việc tối ưu hóa siêu tham số trong mô hình AI là gì?","opts":["Giảm thời gian huấn luyện mô hình.","Cải thiện hiệu suất của mô hình.","Giảm kích thước của mô hình.","Tăng khả năng giải thích của mô hình."],"ans":1,"exp":"Tối ưu hóa siêu tham số (Hyperparameter Tuning — như learning rate, max_depth, K...) nhằm đạt hiệu suất dự đoán tốt nhất cho mô hình."},{"num":90,"chapter":5,"q":"Chỉ số nào sau đây thường được sử dụng để đánh giá hiệu suất của mô hình hồi quy?","opts":["Lỗi trung bình bình phương (MSE).","Hệ số xác định (R2).","Lỗi tuyệt đối trung bình (MAE).","Tất cả các đáp án trên"],"ans":3,"exp":"MSE, R² (R-squared) và MAE đều là các thước đo chuẩn để đánh giá bài toán hồi quy."},{"num":91,"chapter":5,"q":"Khi nào nên sử dụng học không giám sát trong dự án AI?","opts":["Khi dữ liệu đã được gán nhãn.","Khi cần dự đoán một giá trị liên tục.","Khi dữ liệu chưa được gán nhãn.","Khi cần huấn luyện robot."],"ans":2,"exp":"Học không giám sát áp dụng cho dữ liệu chưa được gán nhãn (tìm cấu trúc ẩn, gom cụm, giảm chiều). (A: có giám sát; B: hồi quy; D: tăng cường)."},{"num":92,"chapter":5,"q":"Việc làm sạch dữ liệu trong quá trình chuẩn bị dữ liệu cho dự án AI nhằm mục đích gì?","opts":["Tăng kích thước của dữ liệu.","Loại bỏ các vấn đề không mong muốn trong dữ liệu.","Chuyển đổi dữ liệu thành dạng hình ảnh.","Giảm chi phí lưu trữ dữ liệu."],"ans":1,"exp":"Làm sạch dữ liệu (Data Cleaning) xử lý nhiễu, giá trị thiếu, trùng lặp, sai định dạng và các vấn đề làm giảm chất lượng mô hình."},{"num":93,"chapter":5,"q":"Kỹ thuật One-Hot Encoding thường được sử dụng để làm gì trong quá trình chuẩn bị dữ liệu?","opts":["Chuẩn hóa dữ liệu số.","Mã hóa biến phân loại.","Xử lý giá trị thiếu.","Loại bỏ giá trị ngoại lai."],"ans":1,"exp":"One-Hot Encoding chuyển đổi biến phân loại (categorical, ví dụ: Đỏ/Xanh/Vàng) thành các cột nhị phân 0/1 để mô hình học máy có thể xử lý."},{"num":94,"chapter":5,"q":"Tập dữ liệu kiểm định (validation set) được sử dụng để làm gì?","opts":["Điều chỉnh siêu tham số và giảm thiểu nguy cơ quá khớp.","Huấn luyện mô hình.","Đánh giá hiệu suất cuối cùng của mô hình.","So sánh hiệu suất của các mô hình khác nhau."],"ans":0,"exp":"Tập kiểm định (validation set) dùng để tinh chỉnh siêu tham số, dừng sớm (early stopping) nhằm hạn chế quá khớp. (Train set để huấn luyện; Test set đánh giá cuối cùng).","note":"Phân biệt nhanh: A là mục đích cốt lõi (tinh chỉnh & tránh overfitting); dù thực tế validation set cũng hỗ trợ chọn mô hình nhưng đáp án chuẩn của đề cương là A."},{"num":95,"chapter":5,"q":"Trong quá trình xây dựng mô hình AI, việc lựa chọn thuật toán phụ thuộc vào yếu tố nào?","opts":["Ngôn ngữ lập trình.","Loại bài toán.","Thời gian thực hiện.","Kinh nghiệm của người xây dựng."],"ans":1,"exp":"Yếu tố quyết định đầu tiên khi chọn thuật toán là loại bài toán (phân loại, hồi quy, phân cụm, chuỗi thời gian, xử lý ảnh/văn bản...)."},{"num":96,"chapter":5,"q":"Mục đích của việc lưu trữ mô hình AI đã huấn luyện là gì?","opts":["Giảm kích thước của mô hình.","Tái sử dụng mô hình cho các dự án khác.","Chia sẻ mô hình với người dùng khác.","Bảo vệ mô hình khỏi các cuộc tấn công mạng."],"ans":1,"exp":"Lưu trọng số/mô hình đã huấn luyện để có thể nạp lại, triển khai và tái sử dụng mà không phải tốn thời gian/tài nguyên huấn luyện lại từ đầu."},{"num":97,"chapter":5,"q":"Để trực quan hóa kết quả dự đoán của mô hình AI, có thể sử dụng công cụ nào sau đây?","opts":["Microsoft Excel.","Biểu đồ phân tán.","Máy tính cầm tay.","Notepad."],"ans":1,"exp":"Biểu đồ phân tán (Scatter plot) thường được dùng để so sánh trực quan giữa giá trị thực tế và giá trị dự đoán của mô hình."},{"num":98,"chapter":5,"q":"Trong quá trình đánh giá mô hình, tại sao cần so sánh hiệu suất trên tập kiểm tra và tập kiểm định?","opts":["Để xác định thời gian huấn luyện mô hình.","Để tính toán chi phí xây dựng mô hình.","Để kiểm tra khả năng tổng quát hóa của mô hình.","Để lựa chọn siêu tham số tốt nhất."],"ans":2,"exp":"So sánh kết quả giữa tập kiểm định và tập kiểm tra giúp phát hiện mô hình có bị overfitting vào tập kiểm định hay không và đánh giá khả năng tổng quát hóa."},{"num":99,"chapter":5,"q":"Phân tích các trường hợp dự đoán sai của mô hình AI giúp ích gì cho việc cải thiện mô hình?","opts":["Tăng tốc độ huấn luyện mô hình.","Giảm kích thước của mô hình.","Hiểu rõ giới hạn và nguyên nhân gây ra lỗi.","Tự động điều chỉnh siêu tham số."],"ans":2,"exp":"Phân tích lỗi (Error Analysis) giúp nhận ra mô hình yếu ở nhóm dữ liệu nào, từ đó bổ sung dữ liệu/đặc trưng hoặc đổi thuật toán hợp lý."},{"num":100,"chapter":5,"q":"Khi trình bày dự án AI, điều gì là quan trọng nhất?","opts":["Sử dụng nhiều thuật ngữ chuyên ngành.","Truyền đạt rõ ràng mục tiêu, phương pháp và kết quả.","Trình bày tất cả các chi tiết kỹ thuật.","Thuyết trình với tốc độ nhanh."],"ans":1,"exp":"Người nghe cần nắm rõ bài toán/mục tiêu là gì, cách tiếp cận ra sao và kết quả đạt được thế nào một cách mạch lạc."},{"num":101,"chapter":5,"q":"Mục đích của việc đề xuất hướng phát triển tiếp theo cho dự án AI là gì?","opts":["Kéo dài thời gian thực hiện dự án.","Tăng số lượng người tham gia dự án.","Giảm bớt trách nhiệm của nhóm phát triển.","Cải thiện hoặc mở rộng ứng dụng của mô hình."],"ans":3,"exp":"Đề xuất hướng phát triển giúp nâng cấp độ chính xác, khắc phục hạn chế hiện tại và mở rộng phạm vi ứng dụng thực tiễn."},{"num":102,"chapter":5,"q":"Theo tài liệu, bước đầu tiên trong quy trình thực hiện một dự án AI là gì?","opts":["Xây dựng mô hình.","Thu thập dữ liệu.","Tư duy bài toán.","Trình bày dự án."],"ans":2,"exp":"'Tư duy bài toán' (Problem Framing/Thinking) là bước khởi đầu giúp hiểu đúng vấn đề cần giải quyết trước khi đi vào dữ liệu và mô hình."},{"num":103,"chapter":5,"q":"Việc xác định rõ ràng vấn đề cần giải quyết trong dự án AI giúp ích gì?","opts":["Tăng tốc độ xử lý dữ liệu.","Giảm chi phí thực hiện dự án.","Đảm bảo dự án đi đúng hướng và đạt được kết quả mong muốn.","Loại bỏ hoàn toàn các rủi ro trong dự án."],"ans":2,"exp":"Xác định đúng vấn đề giúp toàn nhóm thống nhất mục tiêu, tránh làm sai hướng hoặc lãng phí công sức."},{"num":104,"chapter":5,"q":"Phân tích các yếu tố ảnh hưởng đến bài toán AI bao gồm những yếu tố nào?","opts":["Bao gồm dữ liệu đầu vào.","Bao gồm các ràng buộc về kỹ thuật.","Bao gồm các yêu cầu từ phía người dùng.","Bao gồm dữ liệu, kỹ thuật, con người và các yêu cầu từ phía người dùng."],"ans":3,"exp":"Một bài toán AI thực tế chịu tác động tổng hợp từ cả dữ liệu, ràng buộc kỹ thuật, yếu tố con người và yêu cầu nghiệp vụ/người dùng."},{"num":105,"chapter":5,"q":"Học tăng cường thường được sử dụng trong những bài toán AI nào?","opts":["Phân loại hình ảnh.","Dự đoán giá nhà.","Tối ưu hóa hành động trong môi trường tương tác.","Phân cụm dữ liệu."],"ans":2,"exp":"Học tăng cường (Reinforcement Learning) huấn luyện tác tử (agent) ra quyết định tối ưu qua cơ chế thưởng/phạt khi tương tác với môi trường (game, robot, xe tự hành)."},{"num":106,"chapter":5,"q":"Mục đích của việc đặt ra các câu hỏi cụ thể trong quá trình tư duy bài toán là gì?","opts":["Làm tăng độ phức tạp của dự án.","Làm rõ mục tiêu và hướng dẫn quá trình thực hiện dự án.","Giảm bớt khối lượng công việc.","Tránh việc phải thu thập dữ liệu."],"ans":1,"exp":"Các câu hỏi cụ thể giúp làm rõ phạm vi, đầu vào/đầu ra, tiêu chí đánh giá và định hướng các bước tiếp theo."},{"num":107,"chapter":5,"q":"Việc chia nhỏ bài toán thành các bước cụ thể giúp ích gì cho việc thực hiện dự án AI?","opts":["Tăng tính phức tạp của dự án.","Giảm bớt độ phức tạp và tạo điều kiện phân công nhiệm vụ.","Tăng sự sáng tạo trong dự án.","Kéo dài thời gian thực hiện dự án."],"ans":1,"exp":"Chiến lược chia để trị (decomposition) giúp bài toán dễ kiểm soát, dễ đo tiến độ và phân công rõ ràng cho từng thành viên."},{"num":108,"chapter":5,"q":"Nền tảng nào sau đây thường được sử dụng để quản lý mã nguồn trong dự án AI?","opts":["Microsoft Word.","Zoom.","Google Drive.","GitHub."],"ans":3,"exp":"GitHub sử dụng Git để quản lý phiên bản mã nguồn, theo dõi thay đổi và cộng tác nhóm trong các dự án phần mềm và AI."},{"num":109,"chapter":5,"q":"Tầm quan trọng của việc duy trì tính đồng bộ giữa các thành viên trong nhóm là gì?","opts":["Tạo ra sự cạnh tranh giữa các thành viên.","Giảm bớt trách nhiệm của trưởng nhóm.","Đảm bảo sự phối hợp hiệu quả và tiến độ của dự án.","Hạn chế việc trao đổi thông tin giữa các thành viên."],"ans":2,"exp":"Đồng bộ thông tin, dữ liệu và mã nguồn giúp các thành viên phối hợp nhịp nhàng, hạn chế xung đột và giữ vững tiến độ."},{"num":110,"chapter":5,"q":"Trong quá trình trình bày dự án AI, điều gì là quan trọng nhất?","opts":["Sử dụng nhiều hiệu ứng động trong slide.","Truyền đạt rõ ràng kết quả và giá trị của dự án.","Thuyết trình truyền cảm.","Không trình bày những hạn chế của dự án."],"ans":1,"exp":"Trọng tâm buổi trình bày là giúp người nghe thấy rõ kết quả thực tế và giá trị mà dự án mang lại."},{"num":111,"chapter":5,"q":"Thảo luận về điểm mạnh và điểm yếu của dự án AI giúp ích gì?","opts":["Làm tăng thời gian thuyết trình.","Nhận diện những khía cạnh cần cải thiện và phát triển dự án.","Tăng sự tự tin của nhóm phát triển.","Tạo ra tranh luận sôi nổi giữa các thành viên."],"ans":1,"exp":"Đánh giá trung thực điểm mạnh/điểm yếu giúp xác định đúng hướng khắc phục và nâng cấp cho phiên bản sau."},{"num":112,"chapter":5,"q":"Tại sao cần thu thập ý kiến phản hồi sau khi trình bày dự án AI?","opts":["Để đánh giá mức độ hài lòng của khán giả.","Để khen ngợi nhóm phát triển.","Để hoàn thiện và cải thiện dự án.","Để so sánh với các dự án khác."],"ans":2,"exp":"Phản hồi từ giảng viên/người dùng/hội đồng cung cấp góc nhìn khách quan để hoàn thiện và nâng cao chất lượng dự án."},{"num":113,"chapter":5,"q":"Công cụ nào sau đây có thể được sử dụng để trực quan hóa kết quả của dự án AI?","opts":["Máy tính cầm tay.","Biểu đồ.","Bảng tính.","Notepad."],"ans":1,"exp":"Biểu đồ (charts/plots) giúp truyền tải xu hướng, độ chính xác và sự so sánh kết quả một cách trực quan nhất."},{"num":114,"chapter":5,"q":"Khi trình bày dự án AI, nên sử dụng ngôn ngữ như thế nào?","opts":["Ngôn ngữ chuyên ngành, phức tạp hóa.","Ngôn ngữ dễ hiểu, rõ ràng.","Ngôn ngữ mang tính chất quảng cáo.","Ngôn ngữ tương đối chính xác."],"ans":1,"exp":"Ngôn ngữ rõ ràng, dễ hiểu giúp cả người không chuyên về kỹ thuật vẫn nắm bắt được mục tiêu và giá trị dự án."},{"num":115,"chapter":5,"q":"Mục đích của việc trình bày dự án AI là gì?","opts":["Để đánh giá kết quả học tập của sinh viên.","Để truyền đạt kết quả và giá trị của dự án đến người nghe.","Để quảng bá sản phẩm AI.","Để hoàn thành dự án."],"ans":1,"exp":"Mục tiêu cốt lõi của báo cáo/thuyết trình là truyền đạt rõ ràng kết quả, đóng góp và giá trị của dự án đến đối tượng nghe."},{"num":116,"chapter":5,"q":"Thái độ nào sau đây là quan trọng nhất khi thực hiện một dự án AI?","opts":["Tự do cá nhân.","Tinh thần hợp tác.","Lạc quan.","Giữ nguyên quan điểm cá nhân."],"ans":1,"exp":"Dự án AI là công việc liên ngành (dữ liệu, thuật toán, hạ tầng, nghiệp vụ), đòi hỏi tinh thần hợp tác và làm việc nhóm hiệu quả."}];
+
+    const CHAPTERS = [
+      { id: 1, name: "Tổng quan về Trí tuệ nhân tạo (AI)", short: "Chương 1", range: "Câu 1–20" },
+      { id: 2, name: "Khoa học dữ liệu & Cơ sở dữ liệu", short: "Chương 2", range: "Câu 21–40" },
+      { id: 3, name: "Quy trình phân tích & Học máy", short: "Chương 3", range: "Câu 41–60" },
+      { id: 4, name: "Kỹ thuật câu lệnh (Prompt Engineering)", short: "Chương 4", range: "Câu 61–86 (trừ 74)" },
+      { id: 5, name: "Quy trình & Triển khai Dự án AI", short: "Chương 5", range: "Câu 87–116" }
+    ];
+    const CHAPTER_MAP = Object.fromEntries(CHAPTERS.map(c => [c.id, c]));
+    const QUESTION_MAP = Object.fromEntries(QUESTIONS.map(q => [q.num, q]));
+    const LETTERS = ["A", "B", "C", "D"];
+    const STORE_KEY = "khdl_ttnt_quiz_state_v1";
+
+    const DEFAULT_STATE = () => ({
+      theme: "light",
+      progress: {},     // { [num]: { attempts, correct, wrong, lastCorrect } }
+      starred: {},      // { [num]: true }
+      mastered: {},     // { [num]: true } (flashcard)
+      history: [],      // [{ id, date, label, mode, total, correct, wrong, skipped, score10, elapsed }]
+      session: null,    // active quiz session
+      lastResult: null  // last completed result for review
+    });
+
+    let state = loadState();
+    let timerHandle = null;
+    let currentView = "home";
+    let confirmCallback = null;
+    let resultFilter = "all";
+    let bankHideAns = false;
+    let flashState = { list: [], idx: 0, showOpts: true, flipped: false };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORE_KEY);
+        if (!raw) return DEFAULT_STATE();
+        const parsed = JSON.parse(raw);
+        return { ...DEFAULT_STATE(), ...parsed };
+      } catch {
+        return DEFAULT_STATE();
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORE_KEY, JSON.stringify(state));
+      } catch {
+        // Ignore storage quota errors gracefully
+      }
+    }
+
+    function esc(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function normalizeVi(str) {
+      return String(str ?? "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/đ/g, "d")
+        .replace(/Đ/g, "d");
+    }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function canShuffleOptions(q) {
+      if (q.opts.length < 4) return false;
+      const joined = q.opts.join(" | ");
+      return !/(tất cả|cả\s+a\s+và\s+b|không có đáp án đúng)/i.test(joined);
+    }
+
+    function formatTime(sec) {
+      sec = Math.max(0, Math.floor(sec));
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    function openConfirm(title, msg, onOk, okLabel = "Đồng ý", danger = false) {
+      document.getElementById("confirmTitle").textContent = title;
+      document.getElementById("confirmMsg").textContent = msg;
+      const okBtn = document.getElementById("btnConfirmOk");
+      okBtn.textContent = okLabel;
+      okBtn.className = danger ? "btn btn-danger" : "btn btn-primary";
+      confirmCallback = onOk;
+      document.getElementById("confirmModal").classList.remove("hidden");
+    }
+
+    function closeConfirm() {
+      document.getElementById("confirmModal").classList.add("hidden");
+      confirmCallback = null;
+    }
+
+    /* Theme */
+    function applyTheme() {
+      document.documentElement.setAttribute("data-theme", state.theme);
+      const icon = document.getElementById("themeIcon");
+      if (state.theme === "dark") {
+        icon.innerHTML = `<circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>`;
+      } else {
+        icon.innerHTML = `<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>`;
+      }
+    }
+
+    /* Navigation */
+    function switchView(view) {
+      if (view === "quiz" && !state.session) {
+        if (state.lastResult) {
+          view = "result";
+        } else {
+          showToast("Chọn một chế độ ôn tập để bắt đầu!");
+          view = "home";
+        }
+      }
+      currentView = view;
+      ["home", "quiz", "result", "flash", "bank"].forEach(v => {
+        document.getElementById(`view-${v}`).classList.toggle("hidden", v !== view);
+      });
+      document.querySelectorAll(".nav-tab").forEach(btn => {
+        const active = btn.dataset.view === view || (view === "result" && btn.dataset.view === "quiz");
+        btn.classList.toggle("active", active);
+      });
+      document.getElementById("activeDot").classList.toggle("hidden", !state.session);
+      document.getElementById("paletteCard").classList.remove("mobile-open");
+
+      if (view === "home") {
+        stopTimer();
+        renderHome();
+      } else if (view === "quiz") {
+        startTimer();
+        renderQuiz();
+      } else if (view === "result") {
+        stopTimer();
+        renderResult();
+      } else if (view === "flash") {
+        stopTimer();
+        if (!flashState.list.length) loadFlashDeck();
+        renderFlash();
+      } else if (view === "bank") {
+        stopTimer();
+        renderBank();
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    /* Stats helpers */
+    function getWrongNums() {
+      return QUESTIONS.filter(q => state.progress[q.num] && state.progress[q.num].lastCorrect === false).map(q => q.num);
+    }
+    function getStarredNums() {
+      return QUESTIONS.filter(q => state.starred[q.num]).map(q => q.num);
+    }
+    function getTrickyNums() {
+      return QUESTIONS.filter(q => !!q.note).map(q => q.num);
+    }
+
+    /* Home */
+    function renderHome() {
+      const total = QUESTIONS.length;
+      let attempted = 0, correctLast = 0, totalAns = 0, totalCorrect = 0;
+      for (const q of QUESTIONS) {
+        const p = state.progress[q.num];
+        if (p) {
+          attempted++;
+          if (p.lastCorrect) correctLast++;
+          totalAns += p.attempts || 0;
+          totalCorrect += p.correct || 0;
+        }
+      }
+      const wrongCount = getWrongNums().length;
+      const starCount = getStarredNums().length;
+      const trickyCount = getTrickyNums().length;
+      const accuracy = totalAns ? Math.round((totalCorrect / totalAns) * 100) : 0;
+      const masteryPct = Math.round((correctLast / total) * 100);
+
+      document.getElementById("statAttempted").textContent = attempted;
+      document.getElementById("statAccuracy").textContent = `${accuracy}%`;
+      document.getElementById("statWrong").textContent = wrongCount;
+      document.getElementById("statStarred").textContent = starCount;
+
+      document.getElementById("masteryPct").textContent = `${masteryPct}%`;
+      const circ = 314.16;
+      document.getElementById("masteryRing").style.strokeDashoffset = String(circ * (1 - masteryPct / 100));
+
+      document.getElementById("pillWrongCount").textContent = `${wrongCount} câu`;
+      document.getElementById("pillStarCount").textContent = `${starCount} câu`;
+      document.getElementById("pillTrickyCount").textContent = `${trickyCount} câu`;
+      document.getElementById("actWrongOnly").disabled = wrongCount === 0;
+      document.getElementById("actStarredOnly").disabled = starCount === 0;
+
+      // Resume banner
+      const banner = document.getElementById("resumeBanner");
+      if (state.session) {
+        const s = state.session;
+        const done = Object.keys(s.answers || {}).length;
+        banner.classList.remove("hidden");
+        document.getElementById("resumeDesc").textContent =
+          `${s.label} · ${s.mode === "exam" ? "Thi thử" : "Luyện tập"} · Đã trả lời ${done}/${s.items.length} câu`;
+      } else {
+        banner.classList.add("hidden");
+      }
+
+      // Chapters
+      const grid = document.getElementById("chapterGrid");
+      grid.innerHTML = CHAPTERS.map(ch => {
+        const qs = QUESTIONS.filter(q => q.chapter === ch.id);
+        const mastered = qs.filter(q => state.progress[q.num]?.lastCorrect).length;
+        const wrong = qs.filter(q => state.progress[q.num]?.lastCorrect === false).length;
+        const pct = Math.round((mastered / qs.length) * 100);
+        return `
+          <div class="card chapter-card">
+            <div class="chapter-top">
+              <div>
+                <span class="pill">${esc(ch.short)} · ${esc(ch.range)}</span>
+                <h3>${esc(ch.name)}</h3>
+                <div class="chapter-meta">${qs.length} câu hỏi · Đã làm đúng ${mastered}/${qs.length} (${pct}%)</div>
+              </div>
+              ${wrong ? `<span class="pill pill-bad">${wrong} sai</span>` : (pct === 100 ? `<span class="pill pill-ok">Hoàn tất</span>` : ``)}
+            </div>
+            <div class="prog-bar ${pct === 100 ? "ok" : ""}"><div style="width:${pct}%"></div></div>
+            <div class="chapter-foot">
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button class="btn btn-primary btn-sm" data-ch-quiz="${ch.id}">Luyện chương</button>
+                <button class="btn btn-sm" data-ch-flash="${ch.id}">Flashcard</button>
+              </div>
+              <button class="btn btn-sm btn-soft" data-ch-bank="${ch.id}">Xem đáp án</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll("[data-ch-quiz]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = Number(btn.dataset.chQuiz);
+          const ch = CHAPTER_MAP[id];
+          const nums = QUESTIONS.filter(q => q.chapter === id).map(q => q.num);
+          startSession({ label: ch.short, mode: "practice", nums, durationSec: 0, shuffleQ: false, shuffleO: false });
+        });
+      });
+      grid.querySelectorAll("[data-ch-flash]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.getElementById("flashChapter").value = btn.dataset.chFlash;
+          loadFlashDeck();
+          switchView("flash");
+        });
+      });
+      grid.querySelectorAll("[data-ch-bank]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.getElementById("bankChapter").value = btn.dataset.chBank;
+          document.getElementById("bankFilter").value = "all";
+          document.getElementById("bankSearch").value = "";
+          switchView("bank");
+        });
+      });
+
+      // History
+      const histHead = document.getElementById("historyHead");
+      const histList = document.getElementById("historyList");
+      if (!state.history.length) {
+        histHead.classList.add("hidden");
+        histList.innerHTML = "";
+      } else {
+        histHead.classList.remove("hidden");
+        histList.innerHTML = state.history.slice(0, 6).map(h => {
+          const cls = h.score10 >= 8 ? "color:var(--ok)" : (h.score10 >= 5 ? "color:var(--warn)" : "color:var(--bad)");
+          return `
+            <div class="card history-row">
+              <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+                <div class="history-score" style="${cls}">${h.score10.toFixed(1)}/10</div>
+                <div>
+                  <div style="font-weight:700;font-size:0.9rem;">${esc(h.label)}</div>
+                  <div style="font-size:0.78rem;color:var(--text-3);">${h.mode === "exam" ? "Thi thử" : "Luyện tập"} · ${esc(h.date)} · ${formatTime(h.elapsed)}</div>
+                </div>
+              </div>
+              <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                <span class="pill pill-ok">${h.correct} đúng</span>
+                ${h.wrong ? `<span class="pill pill-bad">${h.wrong} sai</span>` : ``}
+                ${h.skipped ? `<span class="pill">${h.skipped} trống</span>` : ``}
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+    }
+
+    /* Quiz Session */
+    function startSession({ label, mode, nums, durationSec, shuffleQ, shuffleO }) {
+      if (!nums.length) {
+        showToast("Không có câu hỏi nào phù hợp.");
+        return;
+      }
+      let ordered = shuffleQ ? shuffle(nums) : nums.slice();
+      const items = ordered.map(num => {
+        const q = QUESTION_MAP[num];
+        const base = q.opts.map((_, idx) => idx);
+        const order = (shuffleO && canShuffleOptions(q)) ? shuffle(base) : base;
+        return { num, order };
+      });
+      state.session = {
+        label,
+        mode,
+        items,
+        idx: 0,
+        answers: {},      // { [pos]: chosenOriginalIdx }
+        revealed: {},     // { [pos]: true } (for manual reveal in practice mode)
+        durationSec: durationSec || 0,
+        elapsedSec: 0,
+        startedAt: Date.now()
+      };
+      saveState();
+      switchView("quiz");
+    }
+
+    function stopTimer() {
+      if (timerHandle) {
+        clearInterval(timerHandle);
+        timerHandle = null;
+      }
+    }
+
+    function startTimer() {
+      stopTimer();
+      updateTimerDisplay();
+      timerHandle = setInterval(() => {
+        if (!state.session || currentView !== "quiz") return;
+        state.session.elapsedSec = (state.session.elapsedSec || 0) + 1;
+        updateTimerDisplay();
+        if (state.session.elapsedSec % 5 === 0) saveState();
+        if (state.session.durationSec > 0 && state.session.elapsedSec >= state.session.durationSec) {
+          stopTimer();
+          showToast("Hết giờ! Hệ thống tự động nộp bài.");
+          finishSession();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const el = document.getElementById("quizTimer");
+      if (!state.session) return;
+      const s = state.session;
+      el.classList.remove("warn", "danger");
+      if (s.durationSec > 0) {
+        const rem = Math.max(0, s.durationSec - s.elapsedSec);
+        el.textContent = `⏱ ${formatTime(rem)}`;
+        if (rem <= 60) el.classList.add("danger");
+        else if (rem <= 300) el.classList.add("warn");
+      } else {
+        el.textContent = `⏱ ${formatTime(s.elapsedSec)}`;
+      }
+    }
+
+    function renderQuiz() {
+      const s = state.session;
+      if (!s) return;
+      const item = s.items[s.idx];
+      const q = QUESTION_MAP[item.num];
+      const ch = CHAPTER_MAP[q.chapter];
+      const total = s.items.length;
+      const chosen = s.answers[s.idx];
+      const hasAnswered = chosen !== undefined;
+      const showFeedback = (s.mode === "practice" && (hasAnswered || s.revealed[s.idx]));
+
+      document.getElementById("quizModeBadge").textContent = s.mode === "exam" ? "Thi thử" : "Luyện tập";
+      document.getElementById("quizModeBadge").className = s.mode === "exam" ? "pill pill-ok" : "pill pill-primary";
+      document.getElementById("quizCounter").textContent = `${s.idx + 1} / ${total}`;
+      document.getElementById("quizProgFill").style.width = `${((s.idx + 1) / total) * 100}%`;
+      document.getElementById("btnMobilePal").textContent = `Bảng câu (${Object.keys(s.answers).length}/${total})`;
+
+      document.getElementById("qOrigNum").textContent = `Câu ${q.num}`;
+      document.getElementById("qChapterBadge").textContent = ch.short;
+      document.getElementById("qTrickyBadge").classList.toggle("hidden", !q.note);
+
+      const isStarred = !!state.starred[q.num];
+      const starBtn = document.getElementById("btnStarQ");
+      starBtn.classList.toggle("active", isStarred);
+      document.getElementById("starGlyph").textContent = isStarred ? "★" : "☆";
+
+      document.getElementById("qText").textContent = q.q;
+
+      const optsList = document.getElementById("optsList");
+      optsList.innerHTML = item.order.map((origIdx, dispIdx) => {
+        const key = LETTERS[dispIdx];
+        const cls = ["opt-btn"];
+        let mark = "";
+        if (showFeedback) {
+          if (origIdx === q.ans) {
+            cls.push("correct");
+            mark = "✓";
+          } else if (chosen === origIdx) {
+            cls.push("wrong");
+            mark = "✕";
+          }
+        } else if (chosen === origIdx) {
+          cls.push("selected");
+        }
+        const disabledAttr = (s.mode === "practice" && showFeedback) ? "disabled" : "";
+        return `
+          <button class="${cls.join(" ")}" data-orig="${origIdx}" ${disabledAttr}>
+            <span class="opt-key">${key}</span>
+            <span class="opt-text">${esc(q.opts[origIdx])}</span>
+            ${mark ? `<span class="opt-mark">${mark}</span>` : ``}
+          </button>
+        `;
+      }).join("");
+
+      optsList.querySelectorAll(".opt-btn").forEach(btn => {
+        btn.addEventListener("click", () => selectOption(Number(btn.dataset.orig)));
+      });
+
+      // Explanation box
+      const expBox = document.getElementById("expBox");
+      const revealWrap = document.getElementById("revealWrap");
+      if (showFeedback) {
+        const ansDispIdx = item.order.indexOf(q.ans);
+        const isCorrect = chosen === q.ans;
+        const wasRevealedOnly = !hasAnswered && s.revealed[s.idx];
+        expBox.classList.remove("hidden", "is-wrong");
+        if (!wasRevealedOnly && !isCorrect) expBox.classList.add("is-wrong");
+        document.getElementById("expTitle").textContent = wasRevealedOnly
+          ? `Đáp án đúng: ${LETTERS[ansDispIdx]}. ${q.opts[q.ans]}`
+          : (isCorrect
+              ? `Chính xác! Đáp án: ${LETTERS[ansDispIdx]}`
+              : `Chưa đúng. Đáp án đúng là ${LETTERS[ansDispIdx]}. ${q.opts[q.ans]}`);
+        document.getElementById("expBody").textContent = q.exp;
+        const noteEl = document.getElementById("expNote");
+        if (q.note) {
+          noteEl.classList.remove("hidden");
+          noteEl.innerHTML = `<strong>⚠ Lưu ý đề thi:</strong> ${esc(q.note)}`;
+        } else {
+          noteEl.classList.add("hidden");
+        }
+        revealWrap.classList.add("hidden");
+      } else {
+        expBox.classList.add("hidden");
+        revealWrap.classList.toggle("hidden", s.mode !== "practice");
+      }
+
+      document.getElementById("btnPrevQ").disabled = s.idx === 0;
+      const nextBtn = document.getElementById("btnNextQ");
+      nextBtn.textContent = s.idx === total - 1 ? "Nộp bài ✓" : "Câu tiếp →";
+
+      renderPalette();
+      updateTimerDisplay();
+    }
+
+    function renderPalette() {
+      const s = state.session;
+      const pal = document.getElementById("paletteGrid");
+      document.getElementById("palDoneText").textContent = `${Object.keys(s.answers).length}/${s.items.length}`;
+      pal.innerHTML = s.items.map((item, i) => {
+        const q = QUESTION_MAP[item.num];
+        const cls = ["pal-btn"];
+        const chosen = s.answers[i];
+        if (chosen !== undefined) {
+          if (s.mode === "practice") {
+            cls.push(chosen === q.ans ? "ok" : "bad");
+          } else {
+            cls.push("answered");
+          }
+        }
+        if (i === s.idx) cls.push("current");
+        if (state.starred[item.num]) cls.push("flagged");
+        return `<button class="${cls.join(" ")}" data-go="${i}" title="Câu ${q.num}">${q.num}</button>`;
+      }).join("");
+      pal.querySelectorAll("[data-go]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.session.idx = Number(btn.dataset.go);
+          saveState();
+          document.getElementById("paletteCard").classList.remove("mobile-open");
+          renderQuiz();
+        });
+      });
+    }
+
+    function recordAnswerProgress(num, isCorrect) {
+      const p = state.progress[num] || { attempts: 0, correct: 0, wrong: 0, lastCorrect: false };
+      p.attempts++;
+      if (isCorrect) p.correct++;
+      else p.wrong++;
+      p.lastCorrect = isCorrect;
+      state.progress[num] = p;
+    }
+
+    function selectOption(origIdx) {
+      const s = state.session;
+      if (!s) return;
+      const item = s.items[s.idx];
+      if (s.mode === "practice" && (s.answers[s.idx] !== undefined || s.revealed[s.idx])) return;
+
+      s.answers[s.idx] = origIdx;
+      if (s.mode === "practice") {
+        const q = QUESTION_MAP[item.num];
+        recordAnswerProgress(q.num, origIdx === q.ans);
+      }
+      saveState();
+      renderQuiz();
+    }
+
+    function requestSubmitQuiz() {
+      const s = state.session;
+      if (!s) return;
+      const done = Object.keys(s.answers).length;
+      const left = s.items.length - done;
+      if (left > 0) {
+        openConfirm(
+          "Nộp bài ngay?",
+          `Bạn đã trả lời ${done}/${s.items.length} câu, còn ${left} câu chưa chọn đáp án. Vẫn muốn nộp bài và xem kết quả?`,
+          () => finishSession(),
+          "Nộp bài"
+        );
+      } else {
+        finishSession();
+      }
+    }
+
+    function finishSession() {
+      stopTimer();
+      const s = state.session;
+      if (!s) return;
+      const elapsed = s.elapsedSec || 0;
+      let correct = 0, wrong = 0, skipped = 0;
+      const byChap = {};
+      CHAPTERS.forEach(c => { byChap[c.id] = { total: 0, correct: 0, wrong: 0 }; });
+
+      const details = s.items.map((item, i) => {
+        const q = QUESTION_MAP[item.num];
+        const chosen = s.answers[i];
+        byChap[q.chapter].total++;
+        let status = "skipped";
+        if (chosen === undefined) {
+          skipped++;
+        } else if (chosen === q.ans) {
+          correct++;
+          status = "correct";
+          byChap[q.chapter].correct++;
+          if (s.mode === "exam") recordAnswerProgress(q.num, true);
+        } else {
+          wrong++;
+          status = "wrong";
+          byChap[q.chapter].wrong++;
+          if (s.mode === "exam") recordAnswerProgress(q.num, false);
+        }
+        return { num: item.num, order: item.order, chosen, status };
+      });
+
+      const score10 = s.items.length ? (correct / s.items.length) * 10 : 0;
+      const now = new Date();
+      const dateStr = now.toLocaleString("vi-VN", { hour: "2-digit", minute: "2-digit", day: "2-digit", month: "2-digit" });
+
+      const result = {
+        label: s.label,
+        mode: s.mode,
+        total: s.items.length,
+        correct,
+        wrong,
+        skipped,
+        score10,
+        elapsed,
+        durationSec: s.durationSec || 0,
+        date: dateStr,
+        byChap,
+        details
+      };
+
+      state.history.unshift({
+        id: Date.now(),
+        date: dateStr,
+        label: s.label,
+        mode: s.mode,
+        total: result.total,
+        correct,
+        wrong,
+        skipped,
+        score10,
+        elapsed
+      });
+      if (state.history.length > 20) state.history = state.history.slice(0, 20);
+
+      state.lastResult = result;
+      state.session = null;
+      resultFilter = "all";
+      saveState();
+      switchView("result");
+    }
+
+    /* Result View */
+    function renderResult() {
+      const r = state.lastResult;
+      if (!r) return;
+      const circle = document.getElementById("resScoreCircle");
+      circle.className = "score-big " + (r.score10 >= 8 ? "ok" : (r.score10 >= 5 ? "warn" : "bad"));
+      document.getElementById("resScore10").textContent = r.score10.toFixed(1);
+      document.getElementById("resModePill").textContent = `${r.mode === "exam" ? "Thi thử" : "Luyện tập"} · ${r.label}`;
+      const pct = Math.round((r.correct / r.total) * 100);
+      document.getElementById("resHeadline").textContent =
+        r.score10 >= 9 ? "Xuất sắc! Đã nắm rất chắc 🎉"
+        : r.score10 >= 8 ? "Rất tốt! Sẵn sàng thi rồi 👏"
+        : r.score10 >= 5 ? "Đạt yêu cầu, ôn thêm câu sai nhé!"
+        : "Cần ôn kỹ lại các phần còn hổng!";
+      document.getElementById("resSummaryText").textContent =
+        `Đúng ${r.correct}/${r.total} câu (${pct}%) · Thời gian hoàn thành: ${formatTime(r.elapsed)}.`;
+
+      document.getElementById("resCorrect").textContent = r.correct;
+      document.getElementById("resWrong").textContent = r.wrong;
+      document.getElementById("resSkipped").textContent = r.skipped;
+      document.getElementById("resTime").textContent = formatTime(r.elapsed);
+
+      const retryWrongBtn = document.getElementById("btnRetryWrong");
+      const wrongOrSkip = r.details.filter(d => d.status !== "correct").map(d => d.num);
+      retryWrongBtn.disabled = wrongOrSkip.length === 0;
+      retryWrongBtn.textContent = wrongOrSkip.length ? `Làm lại ${wrongOrSkip.length} câu sai/trống` : "Không có câu sai!";
+
+      // Breakdown
+      document.getElementById("resBreakdown").innerHTML = CHAPTERS.filter(c => r.byChap[c.id]?.total > 0).map(c => {
+        const b = r.byChap[c.id];
+        const cp = Math.round((b.correct / b.total) * 100);
+        return `
+          <div class="card bd-card">
+            <div class="title">${esc(c.short)}: ${esc(c.name)}</div>
+            <div class="prog-bar ${cp >= 80 ? "ok" : ""}"><div style="width:${cp}%"></div></div>
+            <div class="nums"><span>Đúng ${b.correct}/${b.total}</span><span class="mono" style="font-weight:700;">${cp}%</span></div>
+          </div>
+        `;
+      }).join("");
+
+      document.querySelectorAll("#resFilterPills .filter-pill").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.rf === resultFilter);
+      });
+
+      const list = r.details.filter(d => resultFilter === "all" ? true : d.status === resultFilter);
+      const wrap = document.getElementById("resReviewList");
+      if (!list.length) {
+        wrap.innerHTML = `<div class="card" style="padding:26px;text-align:center;color:var(--text-2);">Không có câu hỏi nào ở mục lọc này.</div>`;
+        return;
+      }
+      wrap.innerHTML = list.map(d => {
+        const q = QUESTION_MAP[d.num];
+        const badge = d.status === "correct"
+          ? `<span class="pill pill-ok">✓ Đúng</span>`
+          : (d.status === "wrong" ? `<span class="pill pill-bad">✕ Sai</span>` : `<span class="pill">Bỏ trống</span>`);
+        const isStar = !!state.starred[q.num];
+        return `
+          <div class="card review-card">
+            <div class="q-header" style="margin-bottom:4px;">
+              <div class="q-badges">
+                <span class="pill mono">Câu ${q.num}</span>
+                <span class="pill">${esc(CHAPTER_MAP[q.chapter].short)}</span>
+                ${badge}
+                ${q.note ? `<span class="pill pill-warn">⚠ Dễ nhầm</span>` : ``}
+              </div>
+              <button class="star-btn ${isStar ? "active" : ""}" data-rstar="${q.num}">${isStar ? "★" : "☆"} Đánh dấu</button>
+            </div>
+            <h4>${esc(q.q)}</h4>
+            <div class="review-opts">
+              ${d.order.map((origIdx, dispIdx) => {
+                const cls = ["review-opt"];
+                if (origIdx === q.ans) cls.push("is-correct");
+                else if (d.chosen === origIdx) cls.push("is-user-wrong");
+                return `<div class="${cls.join(" ")}"><strong class="mono">${LETTERS[dispIdx]}.</strong><span>${esc(q.opts[origIdx])}</span></div>`;
+              }).join("")}
+            </div>
+            <div class="bank-exp">
+              <strong>Giải thích:</strong> ${esc(q.exp)}
+              ${q.note ? `<div class="exp-note"><strong>⚠ Lưu ý:</strong> ${esc(q.note)}</div>` : ``}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      wrap.querySelectorAll("[data-rstar]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const num = Number(btn.dataset.rstar);
+          toggleStar(num);
+          renderResult();
+        });
+      });
+    }
+
+    function toggleStar(num) {
+      if (state.starred[num]) delete state.starred[num];
+      else state.starred[num] = true;
+      saveState();
+    }
+
+    /* Flashcards */
+    function loadFlashDeck() {
+      const val = document.getElementById("flashChapter").value;
+      let nums = [];
+      if (val === "all") nums = QUESTIONS.map(q => q.num);
+      else if (val === "wrong") nums = getWrongNums();
+      else if (val === "starred") nums = getStarredNums();
+      else if (val === "tricky") nums = getTrickyNums();
+      else nums = QUESTIONS.filter(q => q.chapter === Number(val)).map(q => q.num);
+      flashState.list = nums;
+      flashState.idx = 0;
+      flashState.flipped = false;
+    }
+
+    function renderFlash() {
+      const empty = document.getElementById("flashEmpty");
+      const active = document.getElementById("flashActiveArea");
+      if (!flashState.list.length) {
+        empty.classList.remove("hidden");
+        active.classList.add("hidden");
+        document.getElementById("flashCounter").textContent = "0 / 0";
+        document.getElementById("flashProg").style.width = "0%";
+        return;
+      }
+      empty.classList.add("hidden");
+      active.classList.remove("hidden");
+
+      const num = flashState.list[flashState.idx];
+      const q = QUESTION_MAP[num];
+      const ch = CHAPTER_MAP[q.chapter];
+      const masteredCount = flashState.list.filter(n => state.mastered[n]).length;
+
+      document.getElementById("flashCounter").textContent = `${flashState.idx + 1} / ${flashState.list.length}`;
+      document.getElementById("flashProg").style.width = `${(masteredCount / flashState.list.length) * 100}%`;
+      document.getElementById("flashCard").classList.toggle("flipped", flashState.flipped);
+
+      document.getElementById("flNum").textContent = `Câu ${q.num}`;
+      document.getElementById("flBackNum").textContent = `Câu ${q.num}`;
+      document.getElementById("flChap").textContent = ch.short;
+      document.getElementById("flMastered").classList.toggle("hidden", !state.mastered[q.num]);
+
+      const star = !!state.starred[q.num];
+      document.getElementById("flStarBtn").classList.toggle("active", star);
+      document.getElementById("flStarGlyph").textContent = star ? "★" : "☆";
+
+      document.getElementById("flQuestion").textContent = q.q;
+      const mini = document.getElementById("flMiniOpts");
+      if (flashState.showOpts) {
+        mini.classList.remove("hidden");
+        mini.innerHTML = q.opts.map((opt, i) => `<div class="flash-mini-opt"><strong class="mono">${LETTERS[i]}.</strong> ${esc(opt)}</div>`).join("");
+      } else {
+        mini.classList.add("hidden");
+      }
+      document.getElementById("btnFlashOptsToggle").textContent = flashState.showOpts ? "Ẩn 4 lựa chọn" : "Hiện 4 lựa chọn";
+
+      document.getElementById("flAnsLetter").textContent = LETTERS[q.ans];
+      document.getElementById("flAnsText").textContent = q.opts[q.ans];
+      document.getElementById("flExp").textContent = q.exp;
+      const noteEl = document.getElementById("flNote");
+      if (q.note) {
+        noteEl.classList.remove("hidden");
+        noteEl.innerHTML = `<strong>⚠ Lưu ý đề thi:</strong> ${esc(q.note)}`;
+      } else {
+        noteEl.classList.add("hidden");
+      }
+
+      document.getElementById("btnFlashPrev").disabled = flashState.idx === 0;
+      document.getElementById("btnFlashNext").disabled = flashState.idx === flashState.list.length - 1;
+    }
+
+    /* Answer Bank */
+    function renderBank() {
+      const qStr = normalizeVi(document.getElementById("bankSearch").value.trim());
+      const chap = document.getElementById("bankChapter").value;
+      const flt = document.getElementById("bankFilter").value;
+
+      const filtered = QUESTIONS.filter(q => {
+        if (chap !== "all" && q.chapter !== Number(chap)) return false;
+        if (flt === "tricky" && !q.note) return false;
+        if (flt === "wrong" && state.progress[q.num]?.lastCorrect !== false) return false;
+        if (flt === "starred" && !state.starred[q.num]) return false;
+        if (qStr) {
+          const hay = normalizeVi(`cau ${q.num} ${q.num} ${q.q} ${q.opts.join(" ")} ${q.exp} ${q.note || ""}`);
+          if (!hay.includes(qStr)) return false;
+        }
+        return true;
+      });
+
+      document.getElementById("bankResultCount").textContent = `${filtered.length} câu`;
+      document.getElementById("btnBankHideAns").textContent = bankHideAns ? "Hiện đáp án" : "Ẩn đáp án";
+
+      // Quick key grid
+      const qkGrid = document.getElementById("quickKeyGrid");
+      document.getElementById("quickKeyCard").classList.toggle("hidden", bankHideAns || filtered.length === 0);
+      qkGrid.innerHTML = filtered.map(q => `
+        <button class="qk-cell ${q.note ? "tricky" : ""}" data-jump="${q.num}" title="Nhảy tới Câu ${q.num}">
+          <span>${q.num}</span><span class="ans">${LETTERS[q.ans]}</span>
+        </button>
+      `).join("");
+      qkGrid.querySelectorAll("[data-jump]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const el = document.getElementById(`bank-q-${btn.dataset.jump}`);
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+        });
+      });
+
+      const listEl = document.getElementById("bankList");
+      if (!filtered.length) {
+        listEl.innerHTML = `<div class="card" style="padding:32px;text-align:center;color:var(--text-2);">Không tìm thấy câu hỏi phù hợp. Thử đổi từ khóa hoặc bộ lọc!</div>`;
+        return;
+      }
+      listEl.innerHTML = filtered.map(q => {
+        const star = !!state.starred[q.num];
+        return `
+          <article class="card bank-card" id="bank-q-${q.num}">
+            <div class="q-header" style="margin-bottom:4px;">
+              <div class="q-badges">
+                <span class="pill mono">Câu ${q.num}</span>
+                <span class="pill">${esc(CHAPTER_MAP[q.chapter].short)}</span>
+                ${!bankHideAns ? `<span class="pill pill-ok">Đáp án: ${LETTERS[q.ans]}</span>` : ``}
+                ${q.note ? `<span class="pill pill-warn">⚠ Dễ nhầm</span>` : ``}
+              </div>
+              <button class="star-btn ${star ? "active" : ""}" data-bstar="${q.num}">${star ? "★" : "☆"}</button>
+            </div>
+            <h4>${esc(q.q)}</h4>
+            <div class="bank-opts">
+              ${q.opts.map((opt, i) => `
+                <div class="bank-opt ${!bankHideAns && i === q.ans ? "ans-shown" : ""}">
+                  <strong class="mono">${LETTERS[i]}.</strong> ${esc(opt)}
+                </div>
+              `).join("")}
+            </div>
+            ${!bankHideAns ? `
+              <div class="bank-exp">
+                <strong>Giải thích:</strong> ${esc(q.exp)}
+                ${q.note ? `<div class="exp-note"><strong>⚠ Lưu ý đề thi:</strong> ${esc(q.note)}</div>` : ``}
+              </div>
+            ` : ``}
+          </article>
+        `;
+      }).join("");
+
+      listEl.querySelectorAll("[data-bstar]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          toggleStar(Number(btn.dataset.bstar));
+          renderBank();
+        });
+      });
+    }
+
+    /* Custom Modal */
+    function initCustomModal() {
+      const checks = document.getElementById("customChapterChecks");
+      checks.innerHTML = CHAPTERS.map(ch => `
+        <label class="check-item">
+          <input type="checkbox" value="${ch.id}" checked />
+          <span><strong>${esc(ch.short)}:</strong> ${esc(ch.name)} <span style="color:var(--text-3);">(${esc(ch.range)})</span></span>
+        </label>
+      `).join("");
+
+      ["customModeSeg", "customCountSeg", "customTimeSeg"].forEach(id => {
+        const grp = document.getElementById(id);
+        grp.querySelectorAll(".seg-btn").forEach(btn => {
+          btn.addEventListener("click", () => {
+            grp.querySelectorAll(".seg-btn").forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+          });
+        });
+      });
+    }
+
+    function isWebHosted() {
+      return /^https?:$/i.test(window.location.protocol);
+    }
+
+    function getBaseShareUrl() {
+      return window.location.origin + window.location.pathname;
+    }
+
+    async function copyText(text, okMsg = "Đã sao chép!") {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(text);
+          showToast(okMsg);
+          return true;
+        }
+      } catch {
+        // Fallback below
+      }
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast(okMsg);
+        return true;
+      } catch {
+        showToast("Không tự copy được — hãy bôi đen và copy thủ công.");
+        return false;
+      } finally {
+        ta.remove();
+      }
+    }
+
+    function openShareModal() {
+      const online = isWebHosted();
+      document.getElementById("shareOnlineBox").classList.toggle("hidden", !online);
+      document.getElementById("shareLocalBox").classList.toggle("hidden", online);
+      if (online) {
+        document.querySelectorAll("#shareQuickLinks .seg-btn").forEach((b, i) => b.classList.toggle("active", i === 0));
+        document.getElementById("shareUrlInput").value = getBaseShareUrl();
+        document.getElementById("nativeShareWrap").classList.toggle("hidden", !navigator.share);
+      }
+      document.getElementById("shareModal").classList.remove("hidden");
+    }
+
+    function applyHashRoute() {
+      const h = (window.location.hash || "").toLowerCase();
+      if (!h || h === "#home") return false;
+      if (h === "#bank") { switchView("bank"); return true; }
+      if (h === "#flash") { loadFlashDeck(); switchView("flash"); return true; }
+      if (h === "#exam") {
+        startSession({
+          label: "Thi thử 40 câu",
+          mode: "exam",
+          nums: shuffle(QUESTIONS.map(q => q.num)).slice(0, 40),
+          durationSec: 30 * 60,
+          shuffleQ: false,
+          shuffleO: true
+        });
+        return true;
+      }
+      if (h === "#tricky") {
+        startSession({ label: "Câu dễ nhầm", mode: "practice", nums: getTrickyNums(), durationSec: 0, shuffleQ: false, shuffleO: false });
+        return true;
+      }
+      const chMatch = h.match(/^#ch=([1-5])$/);
+      if (chMatch) {
+        const id = Number(chMatch[1]);
+        const ch = CHAPTER_MAP[id];
+        startSession({ label: ch.short, mode: "practice", nums: QUESTIONS.filter(q => q.chapter === id).map(q => q.num), durationSec: 0, shuffleQ: false, shuffleO: false });
+        return true;
+      }
+      return false;
+    }
+
+    function bindEvents() {
+      document.getElementById("btnBrand").addEventListener("click", () => switchView("home"));
+      document.getElementById("btnShare").addEventListener("click", openShareModal);
+      document.getElementById("btnCloseShare").addEventListener("click", () => {
+        document.getElementById("shareModal").classList.add("hidden");
+      });
+      document.getElementById("shareModal").addEventListener("click", e => {
+        if (e.target.id === "shareModal") e.target.classList.add("hidden");
+      });
+      document.querySelectorAll("#shareQuickLinks .seg-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#shareQuickLinks .seg-btn").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          document.getElementById("shareUrlInput").value = getBaseShareUrl() + btn.dataset.hash;
+        });
+      });
+      document.getElementById("btnCopyShareUrl").addEventListener("click", () => {
+        copyText(document.getElementById("shareUrlInput").value, "Đã sao chép đường link!");
+      });
+      document.getElementById("btnNativeShare").addEventListener("click", async () => {
+        const url = document.getElementById("shareUrlInput").value;
+        try {
+          await navigator.share({
+            title: "Ôn tập KHDL&TTNT — 115 câu trắc nghiệm",
+            text: "Web ôn tập cuối kỳ KHDL&TTNT (115 câu có giải thích, thi thử 40 câu & Flashcard):",
+            url
+          });
+        } catch {
+          // User dismissed share sheet
+        }
+      });
+      document.querySelectorAll(".nav-tab").forEach(btn => {
+        btn.addEventListener("click", () => switchView(btn.dataset.view));
+      });
+      document.getElementById("btnTheme").addEventListener("click", () => {
+        state.theme = state.theme === "dark" ? "light" : "dark";
+        saveState();
+        applyTheme();
+      });
+      document.getElementById("btnResetAll").addEventListener("click", () => {
+        openConfirm(
+          "Xóa toàn bộ tiến độ?",
+          "Tất cả điểm lịch sử, câu làm sai, đánh dấu sao và bài làm dở sẽ bị xóa khỏi trình duyệt này.",
+          () => {
+            const theme = state.theme;
+            state = DEFAULT_STATE();
+            state.theme = theme;
+            saveState();
+            showToast("Đã đặt lại toàn bộ dữ liệu.");
+            switchView("home");
+          },
+          "Xóa hết",
+          true
+        );
+      });
+
+      // Home actions
+      document.getElementById("btnResumeSession").addEventListener("click", () => switchView("quiz"));
+      document.getElementById("btnDiscardSession").addEventListener("click", () => {
+        openConfirm("Hủy bài đang làm?", "Tiến độ của bài làm dở hiện tại sẽ bị bỏ.", () => {
+          state.session = null;
+          saveState();
+          renderHome();
+        }, "Hủy bài", true);
+      });
+      document.getElementById("actFullPractice").addEventListener("click", () => {
+        startSession({
+          label: "Toàn bộ đề cương",
+          mode: "practice",
+          nums: QUESTIONS.map(q => q.num),
+          durationSec: 0,
+          shuffleQ: false,
+          shuffleO: false
+        });
+      });
+      document.getElementById("actMockExam").addEventListener("click", () => {
+        startSession({
+          label: "Thi thử 40 câu",
+          mode: "exam",
+          nums: shuffle(QUESTIONS.map(q => q.num)).slice(0, 40),
+          durationSec: 30 * 60,
+          shuffleQ: false,
+          shuffleO: true
+        });
+      });
+      document.getElementById("actCustomQuiz").addEventListener("click", () => {
+        document.getElementById("customModal").classList.remove("hidden");
+      });
+      document.getElementById("actWrongOnly").addEventListener("click", () => {
+        const nums = getWrongNums();
+        startSession({ label: "Ôn lại câu sai", mode: "practice", nums, durationSec: 0, shuffleQ: true, shuffleO: false });
+      });
+      document.getElementById("actStarredOnly").addEventListener("click", () => {
+        const nums = getStarredNums();
+        startSession({ label: "Câu đánh dấu sao", mode: "practice", nums, durationSec: 0, shuffleQ: false, shuffleO: false });
+      });
+      document.getElementById("actTrickyOnly").addEventListener("click", () => {
+        const nums = getTrickyNums();
+        startSession({ label: "Câu dễ nhầm", mode: "practice", nums, durationSec: 0, shuffleQ: false, shuffleO: false });
+      });
+      document.getElementById("btnClearHistory").addEventListener("click", () => {
+        state.history = [];
+        saveState();
+        renderHome();
+        showToast("Đã xóa lịch sử làm bài.");
+      });
+
+      // Custom modal
+      document.getElementById("btnCancelCustom").addEventListener("click", () => {
+        document.getElementById("customModal").classList.add("hidden");
+      });
+      document.getElementById("customModal").addEventListener("click", e => {
+        if (e.target.id === "customModal") e.target.classList.add("hidden");
+      });
+      document.getElementById("btnStartCustom").addEventListener("click", () => {
+        const chIds = Array.from(document.querySelectorAll("#customChapterChecks input:checked")).map(i => Number(i.value));
+        if (!chIds.length) {
+          showToast("Hãy chọn ít nhất 1 chương!");
+          return;
+        }
+        const mode = document.querySelector("#customModeSeg .seg-btn.active").dataset.val;
+        const countVal = document.querySelector("#customCountSeg .seg-btn.active").dataset.val;
+        const timeMin = Number(document.querySelector("#customTimeSeg .seg-btn.active").dataset.val);
+        const shuffleQ = document.getElementById("optShuffleQ").checked;
+        const shuffleO = document.getElementById("optShuffleO").checked;
+
+        let nums = QUESTIONS.filter(q => chIds.includes(q.chapter)).map(q => q.num);
+        if (shuffleQ) nums = shuffle(nums);
+        if (countVal !== "all") nums = nums.slice(0, Number(countVal));
+        const label = chIds.length === CHAPTERS.length ? "Tùy chỉnh (Tất cả)" : `Tùy chỉnh (${chIds.map(id => `Ch.${id}`).join(", ")})`;
+        document.getElementById("customModal").classList.add("hidden");
+        startSession({ label, mode, nums, durationSec: timeMin * 60, shuffleQ: false, shuffleO });
+      });
+
+      // Confirm modal
+      document.getElementById("btnConfirmCancel").addEventListener("click", closeConfirm);
+      document.getElementById("btnConfirmOk").addEventListener("click", () => {
+        const cb = confirmCallback;
+        closeConfirm();
+        if (cb) cb();
+      });
+
+      // Quiz controls
+      document.getElementById("btnStarQ").addEventListener("click", () => {
+        const qNum = state.session.items[state.session.idx].num;
+        toggleStar(qNum);
+        renderQuiz();
+      });
+      document.getElementById("btnRevealAns").addEventListener("click", () => {
+        state.session.revealed[state.session.idx] = true;
+        saveState();
+        renderQuiz();
+      });
+      document.getElementById("btnPrevQ").addEventListener("click", () => {
+        if (state.session.idx > 0) {
+          state.session.idx--;
+          saveState();
+          renderQuiz();
+        }
+      });
+      document.getElementById("btnNextQ").addEventListener("click", () => {
+        if (state.session.idx < state.session.items.length - 1) {
+          state.session.idx++;
+          saveState();
+          renderQuiz();
+        } else {
+          requestSubmitQuiz();
+        }
+      });
+      document.getElementById("btnSubmitQuiz").addEventListener("click", requestSubmitQuiz);
+      document.getElementById("btnMobilePal").addEventListener("click", () => {
+        document.getElementById("paletteCard").classList.toggle("mobile-open");
+        document.getElementById("palCloseWrap").style.display = "block";
+      });
+      document.getElementById("btnClosePal").addEventListener("click", () => {
+        document.getElementById("paletteCard").classList.remove("mobile-open");
+      });
+
+      // Result controls
+      document.getElementById("btnRetryWrong").addEventListener("click", () => {
+        const nums = state.lastResult.details.filter(d => d.status !== "correct").map(d => d.num);
+        startSession({ label: "Làm lại câu sai", mode: "practice", nums, durationSec: 0, shuffleQ: true, shuffleO: false });
+      });
+      document.getElementById("btnRetrySame").addEventListener("click", () => {
+        const r = state.lastResult;
+        startSession({
+          label: r.label,
+          mode: r.mode,
+          nums: r.details.map(d => d.num),
+          durationSec: r.durationSec || 0,
+          shuffleQ: r.mode === "exam",
+          shuffleO: r.mode === "exam"
+        });
+      });
+      document.getElementById("btnCopyScore").addEventListener("click", () => {
+        const r = state.lastResult;
+        if (!r) return;
+        const linkPart = isWebHosted() ? `\nVào làm thử tại: ${getBaseShareUrl()}` : "";
+        const txt = `Kết quả ôn tập KHDL&TTNT (${r.label}): ${r.score10.toFixed(1)}/10 — đúng ${r.correct}/${r.total} câu (${formatTime(r.elapsed)}).${linkPart}`;
+        copyText(txt, "Đã sao chép kết quả để gửi nhóm!");
+      });
+      document.getElementById("btnResultHome").addEventListener("click", () => switchView("home"));
+      document.querySelectorAll("#resFilterPills .filter-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          resultFilter = btn.dataset.rf;
+          renderResult();
+        });
+      });
+
+      // Flashcard controls
+      document.getElementById("flashChapter").addEventListener("change", () => {
+        loadFlashDeck();
+        renderFlash();
+      });
+      document.getElementById("btnFlashShuffle").addEventListener("click", () => {
+        flashState.list = shuffle(flashState.list);
+        flashState.idx = 0;
+        flashState.flipped = false;
+        renderFlash();
+        showToast("Đã trộn thứ tự thẻ.");
+      });
+      document.getElementById("btnFlashOptsToggle").addEventListener("click", () => {
+        flashState.showOpts = !flashState.showOpts;
+        renderFlash();
+      });
+      document.getElementById("flashCard").addEventListener("click", e => {
+        if (e.target.closest("#flStarBtn")) return;
+        flashState.flipped = !flashState.flipped;
+        renderFlash();
+      });
+      document.getElementById("flStarBtn").addEventListener("click", e => {
+        e.stopPropagation();
+        const num = flashState.list[flashState.idx];
+        toggleStar(num);
+        renderFlash();
+      });
+      document.getElementById("btnFlashPrev").addEventListener("click", () => {
+        if (flashState.idx > 0) { flashState.idx--; flashState.flipped = false; renderFlash(); }
+      });
+      document.getElementById("btnFlashNext").addEventListener("click", () => {
+        if (flashState.idx < flashState.list.length - 1) { flashState.idx++; flashState.flipped = false; renderFlash(); }
+      });
+      document.getElementById("btnFlashKnow").addEventListener("click", () => {
+        const num = flashState.list[flashState.idx];
+        state.mastered[num] = true;
+        saveState();
+        if (flashState.idx < flashState.list.length - 1) { flashState.idx++; flashState.flipped = false; }
+        renderFlash();
+      });
+      document.getElementById("btnFlashNeedReview").addEventListener("click", () => {
+        const num = flashState.list[flashState.idx];
+        delete state.mastered[num];
+        state.starred[num] = true;
+        saveState();
+        showToast(`Đã gắn sao Câu ${num} để ôn lại.`);
+        if (flashState.idx < flashState.list.length - 1) { flashState.idx++; flashState.flipped = false; }
+        renderFlash();
+      });
+
+      // Bank controls
+      document.getElementById("bankSearch").addEventListener("input", renderBank);
+      document.getElementById("bankChapter").addEventListener("change", renderBank);
+      document.getElementById("bankFilter").addEventListener("change", renderBank);
+      document.getElementById("btnBankHideAns").addEventListener("click", () => {
+        bankHideAns = !bankHideAns;
+        renderBank();
+      });
+      document.getElementById("btnBankPrint").addEventListener("click", () => {
+        bankHideAns = false;
+        renderBank();
+        setTimeout(() => window.print(), 100);
+      });
+
+      // Keyboard shortcuts
+      document.addEventListener("keydown", e => {
+        if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
+        if (!document.getElementById("customModal").classList.contains("hidden") ||
+            !document.getElementById("shareModal").classList.contains("hidden") ||
+            !document.getElementById("confirmModal").classList.contains("hidden")) {
+          if (e.key === "Escape") {
+            document.getElementById("customModal").classList.add("hidden");
+            document.getElementById("shareModal").classList.add("hidden");
+            closeConfirm();
+          }
+          return;
+        }
+        if (currentView === "quiz" && state.session) {
+          const s = state.session;
+          const item = s.items[s.idx];
+          const k = e.key.toLowerCase();
+          const keyIdx = { a: 0, "1": 0, b: 1, "2": 1, c: 2, "3": 2, d: 3, "4": 3 }[k];
+          if (keyIdx !== undefined && keyIdx < item.order.length) {
+            e.preventDefault();
+            selectOption(item.order[keyIdx]);
+          } else if (e.key === "ArrowRight" || e.key === "Enter") {
+            e.preventDefault();
+            document.getElementById("btnNextQ").click();
+          } else if (e.key === "ArrowLeft") {
+            e.preventDefault();
+            document.getElementById("btnPrevQ").click();
+          } else if (k === "s") {
+            e.preventDefault();
+            document.getElementById("btnStarQ").click();
+          }
+        } else if (currentView === "flash" && flashState.list.length) {
+          if (e.key === " ") {
+            e.preventDefault();
+            flashState.flipped = !flashState.flipped;
+            renderFlash();
+          } else if (e.key === "ArrowRight") {
+            document.getElementById("btnFlashNext").click();
+          } else if (e.key === "ArrowLeft") {
+            document.getElementById("btnFlashPrev").click();
+          }
+        }
+      });
+    }
+
+    applyTheme();
+    initCustomModal();
+    bindEvents();
+    if (!applyHashRoute()) renderHome();
+  </script>
+</body>
+</html>
